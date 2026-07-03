@@ -27,9 +27,6 @@ The dataset is **synthetically generated** (`generate_data.py`) to match the str
 
 **To run this on real data:** download a public review dataset (e.g. [Amazon Reviews 2023](https://amazon-reviews-2023.github.io/), Kaggle product review sets) and map it to the same columns: `review_id, product_category, product_name, reviewer_name, rating, review_text, review_date, verified_purchase, helpful_votes`. No other code changes are needed.
 
-## Resume bullet
-> Built an end-to-end sentiment analysis pipeline on 900+ product reviews using Python and VADER, uncovering category-level pain points and identifying rating/sentiment mismatches in ~9% of reviews flagged for QA review.
-
 ## Possible extensions
 - Swap in a real Amazon/Kaggle dataset
 - Replace VADER with a transformer sentiment classifier for higher nuance/accuracy
