@@ -1,0 +1,919 @@
+review_id,product_category,product_name,reviewer_name,rating,review_text,review_date,verified_purchase,helpful_votes
+R100695,Home & Kitchen,Electric Kettle 1.7L,R. Gupta,4,"Really happy with this purchase. The sturdy and well made, and looks great on the counter.",2025-10-02,Yes,7.0
+R100556,Sports & Outdoors,Trail Running Shoes,amazon_customer,5,"Been using it for a few weeks now and The held up great on rocky trails, and grip is excellent even when sweaty.",2026-04-11,Yes,11.0
+R100472,Beauty & Personal Care,Electric Facial Cleanser,C. Pillai,3,"Pretty disappointed with this. Caused irritation on sensitive skin, and on top of that pump dispenser stopped working.",2025-12-15,Yes,0.0
+R100859,Books,History of Ancient Trade,shopper_22,1,"Wanted to like this but Felt repetitive after the first few chapters, and on top of that ending felt rushed and unsatisfying.",2026-04-10,Yes,0.0
+R100261,Home & Kitchen,Robot Vacuum X200,shopper_22,5,"This exceeded my expectations. The quieter than I expected, and looks great on the counter.",2026-06-04,Yes,2.0
+R100053,Home & Kitchen,Electric Kettle 1.7L,T. Das,5,"Pleasantly surprised by this one. The sturdy and well made, and looks great on the counter.",2025-09-24,Yes,14.0
+R100455,Home & Kitchen,Memory Foam Pillow,D'Souza,2,"Two weeks in and Way too loud, and on top of that coating started peeling off.",2026-05-21,Yes,0.0
+R100760,Sports & Outdoors,Resistance Bands Set,O. Singh,3,"Been using it for a few weeks now and The held up great on rocky trails, and perfect thickness for joint support.",2026-03-30,Yes,12.0
+R100769,Books,The Silent Orchard (Novel),B. Chatterjee,4,"Honestly impressed — The couldn't put it down, and couldn't put it down.",2025-11-20,Yes,2.0
+R100736,Home & Kitchen,Robot Vacuum X200,N. Reddy,3,"Not what I expected at all. Stopped heating after two weeks, and on top of that smaller than the listing photos suggested.",2026-01-01,No,4.0
+R100600,Books,The Startup Playbook,V. Rao,3,"This exceeded my expectations. The practical exercises actually helped, and recommended it to my whole book club.",2026-06-16,Yes,0.0
+R100505,Home & Kitchen,Stainless Steel Air Fryer,M. Fernandes,4,"Decent for the price, though I've used better.",2026-03-05,Yes,0.0
+R100060,Electronics,4K Streaming Stick,O. Singh,2,"Average product, met basic expectations but didn't wow me.",2025-11-09,Yes,0.0
+R100220,Books,History of Ancient Trade,B. Chatterjee,2,"It's okay, does what it says but nothing special.",2026-04-28,Yes,0.0
+R100847,Books,Modern Python Cookbook,K. Nair,5,"This exceeded my expectations. The beautifully written and well paced, and couldn't put it down.",2025-09-19,Yes,0.0
+R100094,Books,History of Ancient Trade,shopper_22,5,"Pleasantly surprised by this one. The practical exercises actually helped, and couldn't put it down.",2026-04-08,Yes,0.0
+R100735,Grocery,Extra Virgin Olive Oil 1L,V. Rao,5,"Pleasantly surprised by this one. The resealable packaging is handy, and perfect portion size.",2026-05-17,Yes,6.0
+R100491,Books,History of Ancient Trade,K. Nair,3,"Not what I expected at all. Editing errors on almost every chapter, and on top of that editing errors on almost every chapter.",2026-04-13,Yes,0.0
+R100063,Home & Kitchen,Stainless Steel Air Fryer,C. Pillai,2,"Regret buying this — Leaked water from the base, and on top of that plastic parts feel flimsy.",2026-04-23,Yes,8.0
+R100330,Books,Mindful Mornings Journal,D'Souza,5,"This exceeded my expectations. The practical exercises actually helped, and beautifully written and well paced.",2026-03-17,Yes,5.0
+R100750,Books,The Startup Playbook,A. Sharma,4,"Honestly impressed — The recommended it to my whole book club, and recommended it to my whole book club.",2025-12-17,Yes,2.0
+R100046,Home & Kitchen,Ceramic Knife Set,O. Singh,3,"It's okay, does what it says but nothing special.",2026-01-11,Yes,4.0
+R100753,Grocery,Almond Butter Jar,N. Reddy,5,"Been using it for a few weeks now and The resealable packaging is handy, and resealable packaging is handy.",2026-02-27,Yes,12.0
+R100500,Grocery,Extra Virgin Olive Oil 1L,P. Verma,2,"Not bad, not great — pretty middle of the road.",2025-12-20,Yes,4.0
+R100691,Home & Kitchen,Stainless Steel Air Fryer,T. Das,5,"Pleasantly surprised by this one. The so easy to clean, and makes my kitchen routine so much faster.",2026-04-26,Yes,8.0
+R100577,Sports & Outdoors,Adjustable Dumbbell Set,review_guru,2,"Wanted to like this but Lid doesn't seal properly and it leaks, and on top of that sizing runs way too small.",2026-05-15,Yes,0.0
+R100686,Books,The Startup Playbook,N. Reddy,5,"This exceeded my expectations. The print quality and binding are excellent, and practical exercises actually helped.",2026-03-23,Yes,2.0
+R100473,Beauty & Personal Care,Hair Straightener Pro,N. Reddy,5,"Been using it for a few weeks now and The packaging is travel friendly, and skin feels noticeably smoother.",2025-09-26,Yes,8.0
+R100507,Books,The Startup Playbook,L. Menon,5,"Pleasantly surprised by this one. The practical exercises actually helped, and practical exercises actually helped.",2026-05-25,Yes,13.0
+R100445,Grocery,Cold Brew Coffee Concentrate,K. Nair,4,"Honestly impressed — The will definitely reorder, and great texture, not overly sweet.",2026-02-10,Yes,7.0
+R100571,Electronics,Bluetooth Speaker Mini,O. Singh,4,"Honestly impressed — The sound quality is fantastic, and build quality feels premium.",2026-05-24,No,7.0
+R100153,Books,Atomic Habits Workbook,V. Rao,3,"Not bad, not great — pretty middle of the road.",2026-04-02,Yes,13.0
+R100158,Home & Kitchen,Robot Vacuum X200,R. Gupta,5,,2026-05-04,Yes,4.0
+R100164,Beauty & Personal Care,Rechargeable Trimmer,R. Gupta,5,"Really happy with this purchase. The lasted longer than similar products I've tried, and skin feels noticeably smoother.",2026-04-21,Yes,3.0
+R100388,Sports & Outdoors,Adjustable Dumbbell Set,R. Gupta,5,"Honestly impressed — The perfect thickness for joint support, and easy to set up in under ten minutes.",2026-04-24,Yes,0.0
+R100134,Sports & Outdoors,Camping Tent 4-Person,O. Singh,1,"Regret buying this — Zipper broke on the first trip, and on top of that sizing runs way too small.",2025-09-17,Yes,13.0
+R100899,Home & Kitchen,Non-Stick Cookware Set,H. Khan,5,"This exceeded my expectations. The looks great on the counter, and cooks food evenly every time.",2026-03-28,Yes,3.0
+R100586,Sports & Outdoors,Resistance Bands Set,S. Iyer,3,"It's okay, does what it says but nothing special.",2025-12-23,Yes,0.0
+R100024,Sports & Outdoors,Adjustable Dumbbell Set,review_guru,5,"Been using it for a few weeks now and The true to size and very comfortable, and held up great on rocky trails.",2026-03-31,Yes,5.0
+R100898,Sports & Outdoors,Insulated Water Bottle,J. Patel,5,"Pleasantly surprised by this one. The kept water cold for over 24 hours, and held up great on rocky trails.",2025-12-11,Yes,10.0
+R100283,Sports & Outdoors,Insulated Water Bottle,R. Gupta,4,"This exceeded my expectations. The grip is excellent even when sweaty, and held up great on rocky trails.",2026-04-22,Yes,0.0
+R100714,Books,History of Ancient Trade,L. Menon,2,"Two weeks in and Ending felt rushed and unsatisfying, and on top of that felt repetitive after the first few chapters.",2026-01-06,Yes,14.0
+R100205,Beauty & Personal Care,Vitamin C Serum,B. Chatterjee,5,,2026-03-29,Yes,0.0
+R100026,Home & Kitchen,Stainless Steel Air Fryer,M. Fernandes,1,"Two weeks in and Stopped heating after two weeks, and on top of that coating started peeling off.",2026-04-02,Yes,13.0
+R100871,Grocery,Herbal Tea Sampler,A. Sharma,3,"Decent for the price, though I've used better.",2026-03-10,Yes,0.0
+R100892,Electronics,4K Streaming Stick,A. Sharma,5,"Pleasantly surprised by this one. The sound quality is fantastic, and setup took two minutes.",2026-01-29,Yes,0.0
+R100109,Grocery,Extra Virgin Olive Oil 1L,amazon_customer,5,"Been using it for a few weeks now and The perfect portion size, and resealable packaging is handy.",2025-08-09,Yes,8.0
+R100327,Beauty & Personal Care,Hydrating Face Moisturizer,K. Nair,5,"Pleasantly surprised by this one. The lasted longer than similar products I've tried, and lasted longer than similar products I've tried.",2025-09-01,Yes,5.0
+R100742,Beauty & Personal Care,Hydrating Face Moisturizer,H. Khan,5,"Honestly impressed — The lasted longer than similar products I've tried, and lasted longer than similar products I've tried.",2026-01-20,Yes,0.0
+R100179,Electronics,Portable SSD 1TB,review_guru,1,"Two weeks in and Software is buggy and laggy, and on top of that arrived with a dead pixel.",2025-10-29,No,0.0
+R100128,Home & Kitchen,Electric Kettle 1.7L,review_guru,1,"Not what I expected at all. Coating started peeling off, and on top of that stopped heating after two weeks.",2026-01-20,Yes,0.0
+R100384,Home & Kitchen,Electric Kettle 1.7L,K. Nair,5,"Been using it for a few weeks now and The cooks food evenly every time, and so easy to clean.",2025-12-02,Yes,0.0
+R100667,Books,Atomic Habits Workbook,B. Chatterjee,3,"Not bad, not great — pretty middle of the road.",2026-04-15,Yes,0.0
+R100508,Electronics,Noise Cancelling Headphones,N. Reddy,3,"Works fine so far, will update if anything changes.",2026-02-18,Yes,2.0
+R100277,Books,History of Ancient Trade,S. Iyer,5,"Been using it for a few weeks now and The explains complex ideas in a simple way, and practical exercises actually helped.",2026-03-07,Yes,3.0
+R100487,Beauty & Personal Care,Rechargeable Trimmer,review_guru,5,"Honestly impressed — The absorbs quickly with no greasy residue, and packaging is travel friendly.",2025-11-18,Yes,5.0
+R100713,Grocery,Herbal Tea Sampler,S. Iyer,1,"Two weeks in and Much smaller portion than advertised, and on top of that packaging was crushed on arrival.",2026-02-24,Yes,0.0
+R100209,Electronics,Noise Cancelling Headphones,J. Patel,3,"Works fine so far, will update if anything changes.",2026-05-19,Yes,6.0
+R100621,Grocery,Organic Rolled Oats 2kg,R. Gupta,5,"Really happy with this purchase. The tastes fresh and authentic, and arrived well before the best-by date.",2026-04-04,Yes,3.0
+R100242,Home & Kitchen,Stainless Steel Air Fryer,V. Rao,1,"Wanted to like this but Stopped heating after two weeks, and on top of that coating started peeling off.",2025-09-21,Yes,16.0
+R100740,Grocery,Cold Brew Coffee Concentrate,D'Souza,2,"Pretty disappointed with this. Packaging was crushed on arrival, and on top of that jar was leaking inside the box.",2026-03-12,Yes,4.0
+R100098,Books,The Silent Orchard (Novel),L. Menon,2,"Two weeks in and Pages started falling out after a week, and on top of that editing errors on almost every chapter.",2026-06-22,Yes,1.0
+R100013,Home & Kitchen,Memory Foam Pillow,L. Menon,2,"It's okay, does what it says but nothing special.",2026-05-04,Yes,0.0
+R100658,Sports & Outdoors,Yoga Mat Extra Thick,V. Rao,5,"Pleasantly surprised by this one. The perfect thickness for joint support, and held up great on rocky trails.",2026-03-23,Yes,12.0
+R100842,Electronics,Wireless Earbuds Pro,amazon_customer,1,"Pretty disappointed with this. Software is buggy and laggy, and on top of that battery drains way too fast.",2026-01-29,Yes,0.0
+R100585,Beauty & Personal Care,Rechargeable Trimmer,T. Das,3,"Average product, met basic expectations but didn't wow me.",2025-12-27,Yes,2.0
+R100593,Home & Kitchen,Non-Stick Cookware Set,R. Gupta,1,"Regret buying this — Plastic parts feel flimsy, and on top of that plastic parts feel flimsy.",2026-01-30,Yes,4.0
+R100832,Electronics,Portable SSD 1TB,T. Das,5,"Honestly impressed — The syncs instantly with my phone, and build quality feels premium.",2026-03-30,Yes,0.0
+R100630,Electronics,Bluetooth Speaker Mini,shopper_22,3,"Average product, met basic expectations but didn't wow me.",2025-10-25,Yes,9.0
+R100718,Electronics,Noise Cancelling Headphones,amazon_customer,3,"Been using it for a few weeks now and The syncs instantly with my phone, and sound quality is fantastic.",2026-03-11,Yes,9.0
+R100876,Sports & Outdoors,Yoga Mat Extra Thick,shopper_22,5,"Pleasantly surprised by this one. The grip is excellent even when sweaty, and kept water cold for over 24 hours.",2026-04-16,Yes,7.0
+R100478,Electronics,Smartwatch Series 5,C. Pillai,1,"Regret buying this — Software is buggy and laggy, and on top of that arrived with a dead pixel.",2026-05-09,Yes,17.0
+R100766,Beauty & Personal Care,Hair Straightener Pro,shopper_22,2,"Wanted to like this but Packaging arrived leaking, and on top of that packaging arrived leaking.",2026-03-01,Yes,9.0
+R100057,Electronics,Smartwatch Series 5,H. Khan,1,"Two weeks in and Software is buggy and laggy, and on top of that customer support never responded.",2025-11-01,Yes,0.0
+R100418,Sports & Outdoors,Yoga Mat Extra Thick,N. Reddy,5,"This exceeded my expectations. The easy to set up in under ten minutes, and grip is excellent even when sweaty.",2025-11-29,No,8.0
+R100228,Electronics,4K Streaming Stick,P. Verma,2,"Works fine so far, will update if anything changes.",2026-04-30,Yes,0.0
+R100644,Grocery,Protein Bars Variety Pack,L. Menon,4,"Honestly impressed — The tastes fresh and authentic, and will definitely reorder.",2026-01-14,Yes,4.0
+R100578,Grocery,Organic Rolled Oats 2kg,D'Souza,4,"Honestly impressed — The resealable packaging is handy, and perfect portion size.",2026-03-08,Yes,0.0
+R100801,Books,The Startup Playbook,G. Joshi,4,"Average product, met basic expectations but didn't wow me.",2026-04-15,Yes,12.0
+R100838,Home & Kitchen,Non-Stick Cookware Set,A. Sharma,5,"This exceeded my expectations. The cooks food evenly every time, and looks great on the counter.",2026-02-18,Yes,0.0
+R100061,Sports & Outdoors,Resistance Bands Set,R. Gupta,5,"This exceeded my expectations. The true to size and very comfortable, and kept water cold for over 24 hours.",2026-04-22,Yes,0.0
+R100108,Beauty & Personal Care,Hydrating Face Moisturizer,D'Souza,2,"Regret buying this — Barely lasted three weeks, and on top of that pump dispenser stopped working.",2026-04-27,Yes,12.0
+R100140,Beauty & Personal Care,Electric Facial Cleanser,K. Nair,3,"Average product, met basic expectations but didn't wow me.",2025-12-17,Yes,9.0
+R100641,Books,The Silent Orchard (Novel),S. Iyer,5,"Pleasantly surprised by this one. The couldn't put it down, and recommended it to my whole book club.",2025-08-11,Yes,6.0
+R100493,Sports & Outdoors,Camping Tent 4-Person,M. Fernandes,5,"Really happy with this purchase. The grip is excellent even when sweaty, and true to size and very comfortable.",2026-03-29,No,0.0
+R100873,Sports & Outdoors,Trail Running Shoes,B. Chatterjee,2,"Not what I expected at all. Zipper broke on the first trip, and on top of that seams started fraying.",2026-03-26,Yes,9.0
+R100652,Sports & Outdoors,Yoga Mat Extra Thick,O. Singh,3,"Wanted to like this but Seams started fraying, and on top of that sizing runs way too small.",2025-11-10,Yes,16.0
+R100482,Beauty & Personal Care,Hydrating Face Moisturizer,V. Rao,5,"Been using it for a few weeks now and The gentle even on sensitive skin, and absorbs quickly with no greasy residue.",2026-01-19,Yes,0.0
+R100125,Beauty & Personal Care,Rechargeable Trimmer,shopper_22,5,"This exceeded my expectations. The lasted longer than similar products I've tried, and absorbs quickly with no greasy residue.",2025-09-25,Yes,5.0
+R100408,Grocery,Herbal Tea Sampler,J. Patel,1,"Two weeks in and Jar was leaking inside the box, and on top of that packaging was crushed on arrival.",2026-03-07,Yes,0.0
+R100148,Beauty & Personal Care,Electric Facial Cleanser,K. Nair,5,"Honestly impressed — The absorbs quickly with no greasy residue, and lasted longer than similar products I've tried.",2026-05-20,Yes,0.0
+R100879,Books,History of Ancient Trade,M. Fernandes,5,"Been using it for a few weeks now and The practical exercises actually helped, and print quality and binding are excellent.",2025-12-28,No,1.0
+R100600,Books,The Startup Playbook,V. Rao,3,"This exceeded my expectations. The practical exercises actually helped, and recommended it to my whole book club.",2026-06-16,Yes,0.0
+R100562,Grocery,Protein Bars Variety Pack,G. Joshi,4,"This exceeded my expectations. The tastes fresh and authentic, and perfect portion size.",2026-03-20,Yes,2.0
+R100146,Home & Kitchen,Stainless Steel Air Fryer,G. Joshi,3,"Wanted to like this but Leaked water from the base, and on top of that smaller than the listing photos suggested.",2026-02-28,Yes,0.0
+R100253,Books,The Startup Playbook,O. Singh,3,"Not bad, not great — pretty middle of the road.",2025-12-30,Yes,1.0
+R100034,Sports & Outdoors,Camping Tent 4-Person,K. Nair,3,"It's okay, does what it says but nothing special.",2026-03-05,Yes,1.0
+R100289,Electronics,Noise Cancelling Headphones,V. Rao,2,"Pretty disappointed with this. Customer support never responded, and on top of that charging case stopped working after a month.",2026-05-06,Yes,5.0
+R100602,Electronics,4K Streaming Stick,D'Souza,5,"Been using it for a few weeks now and The great value for the price, and syncs instantly with my phone.",2026-04-10,Yes,0.0
+R100171,Books,History of Ancient Trade,amazon_customer,5,"This exceeded my expectations. The recommended it to my whole book club, and couldn't put it down.",2026-01-19,Yes,7.0
+R100168,Beauty & Personal Care,Hair Straightener Pro,amazon_customer,4,"Been using it for a few weeks now and The worth every penny, and gentle even on sensitive skin.",2026-01-12,Yes,1.0
+R100237,Sports & Outdoors,Insulated Water Bottle,H. Khan,3,"Average product, met basic expectations but didn't wow me.",2025-09-10,No,0.0
+R100318,Grocery,Organic Rolled Oats 2kg,amazon_customer,1,"Two weeks in and Arrived past the expiration date, and on top of that much smaller portion than advertised.",2025-09-30,Yes,0.0
+R100099,Grocery,Organic Rolled Oats 2kg,A. Sharma,1,"Not what I expected at all. Jar was leaking inside the box, and on top of that texture was off, seemed stale.",2025-09-10,Yes,5.0
+R100471,Home & Kitchen,Robot Vacuum X200,H. Khan,1,"Not what I expected at all. Plastic parts feel flimsy, and on top of that stopped heating after two weeks.",2026-02-24,Yes,2.0
+R100623,Grocery,Organic Rolled Oats 2kg,C. Pillai,1,"Pretty disappointed with this. Arrived past the expiration date, and on top of that much smaller portion than advertised.",2026-04-27,Yes,0.0
+R100551,Grocery,Organic Rolled Oats 2kg,D'Souza,2,"Wanted to like this but Tastes artificial compared to the store version, and on top of that jar was leaking inside the box.",2026-05-12,Yes,5.0
+R100294,Grocery,Cold Brew Coffee Concentrate,R. Gupta,4,"Not bad, not great — pretty middle of the road.",2025-07-12,Yes,6.0
+R100457,Home & Kitchen,Robot Vacuum X200,review_guru,4,"Honestly impressed — The makes my kitchen routine so much faster, and cooks food evenly every time.",2026-02-24,Yes,5.0
+R100232,Beauty & Personal Care,Rechargeable Trimmer,H. Khan,5,"Pleasantly surprised by this one. The gentle even on sensitive skin, and skin feels noticeably smoother.",2026-03-08,Yes,4.0
+R100409,Home & Kitchen,Ceramic Knife Set,K. Nair,3,"Works fine so far, will update if anything changes.",2025-10-16,Yes,0.0
+R100624,Grocery,Cold Brew Coffee Concentrate,M. Fernandes,5,"This exceeded my expectations. The resealable packaging is handy, and arrived well before the best-by date.",2026-03-26,No,2.0
+R100831,Electronics,Portable SSD 1TB,A. Sharma,5,"Been using it for a few weeks now and The great value for the price, and great value for the price.",2025-11-26,Yes,20.0
+R100110,Beauty & Personal Care,Rechargeable Trimmer,V. Rao,2,"Regret buying this — Caused irritation on sensitive skin, and on top of that barely lasted three weeks.",2025-10-19,Yes,16.0
+R100675,Books,The Startup Playbook,B. Chatterjee,4,"Average product, met basic expectations but didn't wow me.",2026-01-12,Yes,0.0
+R100557,Books,The Startup Playbook,J. Patel,1,"Pretty disappointed with this. Content is outdated for the price, and on top of that pages started falling out after a week.",2026-05-11,Yes,
+R100530,Grocery,Almond Butter Jar,C. Pillai,4,"Been using it for a few weeks now and The great texture, not overly sweet, and arrived well before the best-by date.",2026-04-30,Yes,2.0
+R100357,Beauty & Personal Care,SPF 50 Sunscreen,shopper_22,5,"This exceeded my expectations. The gentle even on sensitive skin, and lasted longer than similar products I've tried.",2026-03-11,Yes,0.0
+R100195,Sports & Outdoors,Trail Running Shoes,O. Singh,1,"Two weeks in and Material tore after light use, and on top of that sizing runs way too small.",2026-01-06,Yes,0.0
+R100855,Grocery,Cold Brew Coffee Concentrate,M. Fernandes,4,"Honestly impressed — The perfect portion size, and arrived well before the best-by date.",2025-10-24,No,5.0
+R100326,Electronics,Wireless Earbuds Pro,H. Khan,3,"Been using it for a few weeks now and The sound quality is fantastic, and battery lasts all day.",2026-05-01,Yes,12.0
+R100511,Electronics,Noise Cancelling Headphones,V. Rao,1,"Two weeks in and Arrived with a dead pixel, and on top of that customer support never responded.",2026-03-27,Yes,0.0
+R100397,Beauty & Personal Care,Rechargeable Trimmer,G. Joshi,4,"This exceeded my expectations. The skin feels noticeably smoother, and worth every penny.",2026-04-21,Yes,0.0
+R100259,Beauty & Personal Care,Hydrating Face Moisturizer,R. Gupta,5,"Been using it for a few weeks now and The packaging is travel friendly, and packaging is travel friendly.",2025-11-01,Yes,13.0
+R100264,Grocery,Protein Bars Variety Pack,K. Nair,5,"Pleasantly surprised by this one. The will definitely reorder, and resealable packaging is handy.",2026-04-10,Yes,20.0
+R100674,Beauty & Personal Care,Hydrating Face Moisturizer,D'Souza,3,"Pretty disappointed with this. Packaging arrived leaking, and on top of that caused irritation on sensitive skin.",2026-03-27,Yes,16.0
+R100256,Electronics,Wireless Earbuds Pro,O. Singh,5,"Really happy with this purchase. The setup took two minutes, and syncs instantly with my phone.",2026-04-24,No,10.0
+R100339,Grocery,Herbal Tea Sampler,D'Souza,5,"Been using it for a few weeks now and The perfect portion size, and tastes fresh and authentic.",2026-05-21,No,7.0
+R100858,Sports & Outdoors,Trail Running Shoes,S. Iyer,2,"Pretty disappointed with this. Lid doesn't seal properly and it leaks, and on top of that poles bent in normal wind.",2026-02-25,Yes,0.0
+R100544,Electronics,Portable SSD 1TB,review_guru,2,"Not bad, not great — pretty middle of the road.",2025-10-08,Yes,11.0
+R100411,Home & Kitchen,Robot Vacuum X200,review_guru,5,"Honestly impressed — The looks great on the counter, and looks great on the counter.",2026-05-08,Yes,2.0
+R100660,Home & Kitchen,Ceramic Knife Set,J. Patel,2,"Pretty disappointed with this. Plastic parts feel flimsy, and on top of that way too loud.",2026-02-26,No,2.0
+R100334,Home & Kitchen,Robot Vacuum X200,M. Fernandes,1,"Two weeks in and Way too loud, and on top of that coating started peeling off.",2025-09-18,Yes,10.0
+R100048,Grocery,Herbal Tea Sampler,amazon_customer,5,"Pleasantly surprised by this one. The will definitely reorder, and will definitely reorder.",2025-12-13,Yes,13.0
+R100074,Books,Modern Python Cookbook,A. Sharma,5,"Pleasantly surprised by this one. The recommended it to my whole book club, and practical exercises actually helped.",2026-03-12,Yes,0.0
+R100159,Sports & Outdoors,Resistance Bands Set,A. Sharma,5,"Pleasantly surprised by this one. The perfect thickness for joint support, and held up great on rocky trails.",2026-05-17,Yes,0.0
+R100878,Sports & Outdoors,Insulated Water Bottle,K. Nair,3,"Average product, met basic expectations but didn't wow me.",2026-02-10,Yes,0.0
+R100553,Home & Kitchen,Memory Foam Pillow,M. Fernandes,1,"Wanted to like this but Coating started peeling off, and on top of that leaked water from the base.",2026-04-05,Yes,0.0
+R100862,Books,The Silent Orchard (Novel),B. Chatterjee,5,"Been using it for a few weeks now and The print quality and binding are excellent, and print quality and binding are excellent.",2026-02-15,Yes,5.0
+R100503,Electronics,4K Streaming Stick,B. Chatterjee,1,"Pretty disappointed with this. Arrived with a dead pixel, and on top of that arrived with a dead pixel.",2026-04-13,Yes,7.0
+R100597,Sports & Outdoors,Trail Running Shoes,O. Singh,5,"This exceeded my expectations. The held up great on rocky trails, and grip is excellent even when sweaty.",2026-04-21,Yes,0.0
+R100716,Electronics,Noise Cancelling Headphones,C. Pillai,5,"Pleasantly surprised by this one. The battery lasts all day, and battery lasts all day.",2025-10-06,Yes,6.0
+R100452,Sports & Outdoors,Trail Running Shoes,A. Sharma,2,"Two weeks in and Sizing runs way too small, and on top of that poles bent in normal wind.",2025-12-13,Yes,1.0
+R100097,Grocery,Organic Rolled Oats 2kg,D'Souza,5,"This exceeded my expectations. The will definitely reorder, and perfect portion size.",2026-03-23,No,12.0
+R100222,Sports & Outdoors,Insulated Water Bottle,M. Fernandes,3,"Really happy with this purchase. The easy to set up in under ten minutes, and grip is excellent even when sweaty.",2026-06-13,Yes,3.0
+R100244,Electronics,Bluetooth Speaker Mini,G. Joshi,4,"Been using it for a few weeks now and The battery lasts all day, and sound quality is fantastic.",2025-11-07,Yes,0.0
+R100886,Home & Kitchen,Robot Vacuum X200,O. Singh,2,"Regret buying this — Coating started peeling off, and on top of that coating started peeling off.",2025-10-15,Yes,0.0
+R100127,Sports & Outdoors,Resistance Bands Set,O. Singh,2,"It's okay, does what it says but nothing special.",2026-01-04,Yes,10.0
+R100316,Grocery,Organic Rolled Oats 2kg,L. Menon,1,"Regret buying this — Arrived past the expiration date, and on top of that texture was off, seemed stale.",2025-10-17,Yes,4.0
+R100611,Home & Kitchen,Stainless Steel Air Fryer,C. Pillai,4,"Honestly impressed — The looks great on the counter, and quieter than I expected.",2025-12-19,Yes,1.0
+R100328,Grocery,Almond Butter Jar,M. Fernandes,5,"Been using it for a few weeks now and The arrived well before the best-by date, and perfect portion size.",2025-12-25,Yes,7.0
+R100080,Home & Kitchen,Non-Stick Cookware Set,T. Das,4,"Works fine so far, will update if anything changes.",2026-02-04,Yes,0.0
+R100426,Sports & Outdoors,Insulated Water Bottle,G. Joshi,5,"Honestly impressed — The perfect thickness for joint support, and true to size and very comfortable.",2026-05-01,Yes,6.0
+R100347,Home & Kitchen,Stainless Steel Air Fryer,O. Singh,1,"Regret buying this — Stopped heating after two weeks, and on top of that smaller than the listing photos suggested.",2026-02-18,Yes,8.0
+R100736,Home & Kitchen,Robot Vacuum X200,N. Reddy,3,"Not what I expected at all. Stopped heating after two weeks, and on top of that smaller than the listing photos suggested.",2026-01-01,No,
+R100614,Grocery,Cold Brew Coffee Concentrate,P. Verma,1,"Not what I expected at all. Tastes artificial compared to the store version, and on top of that jar was leaking inside the box.",2026-02-19,Yes,7.0
+R100216,Books,The Startup Playbook,L. Menon,4,"Decent for the price, though I've used better.",2026-01-20,Yes,10.0
+R100447,Beauty & Personal Care,Hair Straightener Pro,D'Souza,1,"Not what I expected at all. Barely lasted three weeks, and on top of that broke me out within days.",2025-10-16,No,12.0
+R100887,Grocery,Organic Rolled Oats 2kg,T. Das,5,"This exceeded my expectations. The great texture, not overly sweet, and arrived well before the best-by date.",2026-04-10,No,2.0
+R100572,Sports & Outdoors,Camping Tent 4-Person,O. Singh,5,"This exceeded my expectations. The true to size and very comfortable, and easy to set up in under ten minutes.",2026-01-16,Yes,0.0
+R100323,Electronics,Smartwatch Series 5,R. Gupta,5,"Been using it for a few weeks now and The syncs instantly with my phone, and great value for the price.",2026-02-14,Yes,14.0
+R100849,Books,The Startup Playbook,O. Singh,3,"Regret buying this — Content is outdated for the price, and on top of that content is outdated for the price.",2025-12-31,Yes,0.0
+R100204,Beauty & Personal Care,Electric Facial Cleanser,review_guru,4,"It's okay, does what it says but nothing special.",2026-01-23,No,10.0
+R100442,Home & Kitchen,Memory Foam Pillow,M. Fernandes,4,"Pleasantly surprised by this one. The quieter than I expected, and looks great on the counter.",2026-04-13,No,8.0
+R100463,Books,Mindful Mornings Journal,amazon_customer,5,"Been using it for a few weeks now and The beautifully written and well paced, and beautifully written and well paced.",2026-04-14,No,0.0
+R100804,Books,History of Ancient Trade,shopper_22,3,"Been using it for a few weeks now and The practical exercises actually helped, and recommended it to my whole book club.",2026-04-14,Yes,7.0
+R100525,Beauty & Personal Care,Electric Facial Cleanser,H. Khan,1,"Two weeks in and Pump dispenser stopped working, and on top of that pump dispenser stopped working.",2026-05-02,Yes,22.0
+R100371,Beauty & Personal Care,Hydrating Face Moisturizer,O. Singh,3,"Wanted to like this but Caused irritation on sensitive skin, and on top of that smells too strong.",2026-01-30,Yes,13.0
+R100818,Electronics,Wireless Earbuds Pro,shopper_22,5,"Pleasantly surprised by this one. The battery lasts all day, and syncs instantly with my phone.",2026-02-25,Yes,8.0
+R100367,Home & Kitchen,Ceramic Knife Set,O. Singh,1,"Wanted to like this but Plastic parts feel flimsy, and on top of that stopped heating after two weeks.",2026-04-28,Yes,2.0
+R100305,Beauty & Personal Care,Vitamin C Serum,K. Nair,3,"This exceeded my expectations. The skin feels noticeably smoother, and packaging is travel friendly.",2026-03-03,Yes,0.0
+R100377,Home & Kitchen,Memory Foam Pillow,H. Khan,1,"Pretty disappointed with this. Leaked water from the base, and on top of that smaller than the listing photos suggested.",2025-09-17,No,0.0
+R100015,Home & Kitchen,Stainless Steel Air Fryer,shopper_22,5,,2026-04-30,No,0.0
+R100363,Home & Kitchen,Stainless Steel Air Fryer,N. Reddy,4,"Been using it for a few weeks now and The cooks food evenly every time, and quieter than I expected.",2026-01-20,Yes,14.0
+R100446,Grocery,Cold Brew Coffee Concentrate,shopper_22,1,"Not what I expected at all. Tastes artificial compared to the store version, and on top of that arrived past the expiration date.",2025-12-09,Yes,4.0
+R100733,Sports & Outdoors,Camping Tent 4-Person,H. Khan,5,"This exceeded my expectations. The perfect thickness for joint support, and grip is excellent even when sweaty.",2026-02-17,Yes,10.0
+R100779,Home & Kitchen,Ceramic Knife Set,D'Souza,1,"Pretty disappointed with this. Plastic parts feel flimsy, and on top of that stopped heating after two weeks.",2026-03-07,Yes,0.0
+R100854,Beauty & Personal Care,Vitamin C Serum,R. Gupta,5,"Really happy with this purchase. The worth every penny, and absorbs quickly with no greasy residue.",2026-01-12,Yes,0.0
+R100596,Home & Kitchen,Electric Kettle 1.7L,C. Pillai,4,"It's okay, does what it says but nothing special.",2026-05-03,Yes,0.0
+R100627,Sports & Outdoors,Trail Running Shoes,B. Chatterjee,4,"Works fine so far, will update if anything changes.",2026-04-10,Yes,4.0
+R100147,Beauty & Personal Care,Rechargeable Trimmer,M. Fernandes,5,"Honestly impressed — The skin feels noticeably smoother, and worth every penny.",2026-01-09,Yes,7.0
+R100799,Beauty & Personal Care,Rechargeable Trimmer,R. Gupta,5,"Honestly impressed — The lasted longer than similar products I've tried, and skin feels noticeably smoother.",2026-02-10,Yes,5.0
+R100728,Beauty & Personal Care,Hydrating Face Moisturizer,S. Iyer,5,"Really happy with this purchase. The lasted longer than similar products I've tried, and lasted longer than similar products I've tried.",2026-03-27,Yes,2.0
+R100542,Electronics,Portable SSD 1TB,O. Singh,1,"Wanted to like this but Battery drains way too fast, and on top of that arrived with a dead pixel.",2025-12-22,Yes,6.0
+R100761,Beauty & Personal Care,Rechargeable Trimmer,L. Menon,3,"Two weeks in and Smells too strong, and on top of that smells too strong.",2026-01-07,Yes,6.0
+R100470,Electronics,Wireless Earbuds Pro,review_guru,3,,2026-05-19,Yes,8.0
+R100138,Home & Kitchen,Memory Foam Pillow,R. Gupta,5,"Been using it for a few weeks now and The looks great on the counter, and quieter than I expected.",2025-12-13,Yes,0.0
+R100054,Sports & Outdoors,Yoga Mat Extra Thick,C. Pillai,1,"Pretty disappointed with this. Sizing runs way too small, and on top of that lid doesn't seal properly and it leaks.",2026-05-28,Yes,9.0
+R100435,Electronics,Bluetooth Speaker Mini,M. Fernandes,5,"Honestly impressed — The build quality feels premium, and syncs instantly with my phone.",2026-01-02,Yes,1.0
+R100653,Books,Atomic Habits Workbook,T. Das,1,"Pretty disappointed with this. Cover arrived bent and creased, and on top of that content is outdated for the price.",2026-03-16,Yes,0.0
+R100355,Sports & Outdoors,Camping Tent 4-Person,A. Sharma,1,"Regret buying this — Seams started fraying, and on top of that material tore after light use.",2026-04-24,Yes,1.0
+R100774,Home & Kitchen,Stainless Steel Air Fryer,K. Nair,3,"Average product, met basic expectations but didn't wow me.",2026-03-28,Yes,0.0
+R100662,Home & Kitchen,Electric Kettle 1.7L,R. Gupta,3,"Decent for the price, though I've used better.",2026-03-28,Yes,4.0
+R100022,Home & Kitchen,Robot Vacuum X200,M. Fernandes,1,"Wanted to like this but Way too loud, and on top of that smaller than the listing photos suggested.",2026-02-09,No,2.0
+R100833,Books,Atomic Habits Workbook,P. Verma,3,"Really happy with this purchase. The explains complex ideas in a simple way, and beautifully written and well paced.",2026-05-12,Yes,0.0
+R100789,Grocery,Almond Butter Jar,B. Chatterjee,4,"This exceeded my expectations. The great texture, not overly sweet, and tastes fresh and authentic.",2026-06-05,Yes,4.0
+R100820,Books,The Startup Playbook,K. Nair,2,"Pretty disappointed with this. Editing errors on almost every chapter, and on top of that content is outdated for the price.",2026-01-02,Yes,11.0
+R100875,Home & Kitchen,Electric Kettle 1.7L,J. Patel,5,"This exceeded my expectations. The looks great on the counter, and makes my kitchen routine so much faster.",2026-01-20,Yes,10.0
+R100880,Beauty & Personal Care,Rechargeable Trimmer,S. Iyer,2,"Regret buying this — Barely lasted three weeks, and on top of that caused irritation on sensitive skin.",2026-02-02,Yes,0.0
+R100399,Grocery,Protein Bars Variety Pack,review_guru,2,"Average product, met basic expectations but didn't wow me.",2026-05-14,Yes,9.0
+R100626,Electronics,Portable SSD 1TB,T. Das,5,"This exceeded my expectations. The battery lasts all day, and build quality feels premium.",2026-03-20,Yes,0.0
+R100603,Sports & Outdoors,Trail Running Shoes,V. Rao,4,"Pleasantly surprised by this one. The easy to set up in under ten minutes, and held up great on rocky trails.",2026-05-04,Yes,5.0
+R100701,Beauty & Personal Care,Hair Straightener Pro,R. Gupta,5,"Been using it for a few weeks now and The absorbs quickly with no greasy residue, and packaging is travel friendly.",2026-04-19,Yes,9.0
+R100582,Books,The Silent Orchard (Novel),shopper_22,1,"Not what I expected at all. Content is outdated for the price, and on top of that editing errors on almost every chapter.",2026-04-14,Yes,4.0
+R100142,Grocery,Herbal Tea Sampler,M. Fernandes,1,"Regret buying this — Texture was off, seemed stale, and on top of that tastes artificial compared to the store version.",2026-02-15,Yes,6.0
+R100050,Sports & Outdoors,Trail Running Shoes,O. Singh,3,"Been using it for a few weeks now and The perfect thickness for joint support, and easy to set up in under ten minutes.",2026-01-06,Yes,0.0
+R100724,Grocery,Extra Virgin Olive Oil 1L,O. Singh,5,"Been using it for a few weeks now and The resealable packaging is handy, and will definitely reorder.",2026-05-06,No,12.0
+R100484,Grocery,Cold Brew Coffee Concentrate,K. Nair,5,"Been using it for a few weeks now and The tastes fresh and authentic, and great texture, not overly sweet.",2026-06-20,Yes,0.0
+R100666,Electronics,4K Streaming Stick,K. Nair,5,"This exceeded my expectations. The sound quality is fantastic, and great value for the price.",2026-05-11,Yes,0.0
+R100567,Electronics,Noise Cancelling Headphones,C. Pillai,4,,2026-05-04,Yes,2.0
+R100454,Grocery,Organic Rolled Oats 2kg,shopper_22,1,"Regret buying this — Arrived past the expiration date, and on top of that jar was leaking inside the box.",2026-05-09,Yes,7.0
+R100081,Electronics,Wireless Earbuds Pro,C. Pillai,4,"Pleasantly surprised by this one. The setup took two minutes, and syncs instantly with my phone.",2026-05-21,Yes,0.0
+R100669,Books,Mindful Mornings Journal,C. Pillai,3,"Not bad, not great — pretty middle of the road.",2025-10-30,Yes,11.0
+R100270,Beauty & Personal Care,Hair Straightener Pro,D'Souza,2,"Pretty disappointed with this. Barely lasted three weeks, and on top of that packaging arrived leaking.",2025-09-25,Yes,3.0
+R100734,Home & Kitchen,Non-Stick Cookware Set,A. Sharma,4,"Been using it for a few weeks now and The looks great on the counter, and quieter than I expected.",2026-03-27,No,13.0
+R100827,Home & Kitchen,Robot Vacuum X200,shopper_22,2,"Works fine so far, will update if anything changes.",2026-04-20,Yes,5.0
+R100608,Sports & Outdoors,Resistance Bands Set,N. Reddy,2,"Pretty disappointed with this. Sizing runs way too small, and on top of that poles bent in normal wind.",2026-02-14,Yes,5.0
+R100066,Sports & Outdoors,Yoga Mat Extra Thick,C. Pillai,2,"Not bad, not great — pretty middle of the road.",2025-12-21,No,5.0
+R100650,Books,History of Ancient Trade,O. Singh,1,"Pretty disappointed with this. Cover arrived bent and creased, and on top of that editing errors on almost every chapter.",2026-02-12,Yes,10.0
+R100009,Beauty & Personal Care,Hydrating Face Moisturizer,C. Pillai,5,"Pleasantly surprised by this one. The worth every penny, and packaging is travel friendly.",2026-02-05,Yes,0.0
+R100657,Grocery,Organic Rolled Oats 2kg,B. Chatterjee,5,"Really happy with this purchase. The arrived well before the best-by date, and will definitely reorder.",2026-05-07,Yes,9.0
+R100864,Books,Mindful Mornings Journal,M. Fernandes,1,"Pretty disappointed with this. Felt repetitive after the first few chapters, and on top of that editing errors on almost every chapter.",2026-01-18,Yes,0.0
+R100795,Books,Mindful Mornings Journal,T. Das,5,"Pleasantly surprised by this one. The recommended it to my whole book club, and practical exercises actually helped.",2026-05-13,Yes,9.0
+R100466,Books,History of Ancient Trade,M. Fernandes,1,"Pretty disappointed with this. Pages started falling out after a week, and on top of that felt repetitive after the first few chapters.",2026-03-19,Yes,
+R100387,Home & Kitchen,Ceramic Knife Set,G. Joshi,5,"Really happy with this purchase. The quieter than I expected, and sturdy and well made.",2025-12-22,Yes,2.0
+R100712,Books,The Startup Playbook,K. Nair,5,"This exceeded my expectations. The recommended it to my whole book club, and explains complex ideas in a simple way.",2026-01-04,Yes,4.0
+R100113,Grocery,Extra Virgin Olive Oil 1L,K. Nair,3,"Works fine so far, will update if anything changes.",2026-05-13,Yes,8.0
+R100351,Home & Kitchen,Memory Foam Pillow,review_guru,1,"Pretty disappointed with this. Smaller than the listing photos suggested, and on top of that plastic parts feel flimsy.",2026-04-05,No,0.0
+R100664,Electronics,Portable SSD 1TB,R. Gupta,5,"This exceeded my expectations. The build quality feels premium, and build quality feels premium.",2026-02-16,Yes,9.0
+R100632,Beauty & Personal Care,Rechargeable Trimmer,J. Patel,3,"Average product, met basic expectations but didn't wow me.",2026-06-04,Yes,2.0
+R100064,Grocery,Almond Butter Jar,H. Khan,5,"Really happy with this purchase. The perfect portion size, and will definitely reorder.",2026-05-01,Yes,12.0
+R100590,Grocery,Extra Virgin Olive Oil 1L,M. Fernandes,5,"Honestly impressed — The tastes fresh and authentic, and arrived well before the best-by date.",2026-04-29,No,0.0
+R100271,Grocery,Organic Rolled Oats 2kg,review_guru,5,"Pleasantly surprised by this one. The will definitely reorder, and great texture, not overly sweet.",2025-11-12,Yes,2.0
+R100746,Beauty & Personal Care,Electric Facial Cleanser,T. Das,5,"Been using it for a few weeks now and The gentle even on sensitive skin, and absorbs quickly with no greasy residue.",2026-03-17,No,2.0
+R100541,Beauty & Personal Care,SPF 50 Sunscreen,A. Sharma,3,"Not what I expected at all. Caused irritation on sensitive skin, and on top of that packaging arrived leaking.",2026-01-22,No,3.0
+R100390,Beauty & Personal Care,Hydrating Face Moisturizer,R. Gupta,1,"Pretty disappointed with this. Broke me out within days, and on top of that packaging arrived leaking.",2026-05-03,Yes,5.0
+R100423,Books,Atomic Habits Workbook,V. Rao,5,"Been using it for a few weeks now and The print quality and binding are excellent, and print quality and binding are excellent.",2025-12-05,Yes,7.0
+R100020,Books,History of Ancient Trade,R. Gupta,1,"Wanted to like this but Cover arrived bent and creased, and on top of that cover arrived bent and creased.",2026-03-30,Yes,0.0
+R100308,Books,The Startup Playbook,N. Reddy,1,"Regret buying this — Editing errors on almost every chapter, and on top of that felt repetitive after the first few chapters.",2026-04-14,Yes,8.0
+R100702,Electronics,Bluetooth Speaker Mini,review_guru,2,"Wanted to like this but Charging case stopped working after a month, and on top of that arrived with a dead pixel.",2026-04-12,Yes,0.0
+R100720,Home & Kitchen,Robot Vacuum X200,J. Patel,1,"Pretty disappointed with this. Plastic parts feel flimsy, and on top of that coating started peeling off.",2025-12-30,Yes,6.0
+R100543,Beauty & Personal Care,Rechargeable Trimmer,amazon_customer,1,"Regret buying this — Broke me out within days, and on top of that broke me out within days.",2025-12-09,Yes,3.0
+R100815,Sports & Outdoors,Trail Running Shoes,N. Reddy,5,"Been using it for a few weeks now and The grip is excellent even when sweaty, and easy to set up in under ten minutes.",2025-10-10,No,4.0
+R100350,Home & Kitchen,Non-Stick Cookware Set,R. Gupta,4,"Honestly impressed — The cooks food evenly every time, and so easy to clean.",2025-10-07,Yes,0.0
+R100431,Sports & Outdoors,Insulated Water Bottle,A. Sharma,5,"Really happy with this purchase. The held up great on rocky trails, and perfect thickness for joint support.",2026-03-26,Yes,7.0
+R100574,Electronics,Noise Cancelling Headphones,D'Souza,1,"Wanted to like this but Software is buggy and laggy, and on top of that charging case stopped working after a month.",2026-01-15,Yes,6.0
+R100547,Books,Modern Python Cookbook,K. Nair,4,"Pleasantly surprised by this one. The explains complex ideas in a simple way, and beautifully written and well paced.",2025-10-08,Yes,9.0
+R100538,Beauty & Personal Care,Hydrating Face Moisturizer,B. Chatterjee,4,"Decent for the price, though I've used better.",2026-03-22,Yes,7.0
+R100051,Sports & Outdoors,Camping Tent 4-Person,B. Chatterjee,3,"Not what I expected at all. Sizing runs way too small, and on top of that poles bent in normal wind.",2025-12-18,Yes,7.0
+R100186,Grocery,Herbal Tea Sampler,amazon_customer,1,"Regret buying this — Texture was off, seemed stale, and on top of that tastes artificial compared to the store version.",2025-12-31,Yes,10.0
+R100595,Electronics,Portable SSD 1TB,H. Khan,5,"Pleasantly surprised by this one. The great value for the price, and syncs instantly with my phone.",2026-03-10,Yes,0.0
+R100414,Grocery,Protein Bars Variety Pack,H. Khan,3,"Works fine so far, will update if anything changes.",2026-04-28,Yes,7.0
+R100025,Books,The Startup Playbook,J. Patel,5,"Honestly impressed — The couldn't put it down, and recommended it to my whole book club.",2026-03-14,Yes,7.0
+R100858,Sports & Outdoors,Trail Running Shoes,S. Iyer,2,"Pretty disappointed with this. Lid doesn't seal properly and it leaks, and on top of that poles bent in normal wind.",2026-02-25,Yes,0.0
+R100006,Beauty & Personal Care,Hydrating Face Moisturizer,O. Singh,5,"This exceeded my expectations. The worth every penny, and worth every penny.",2026-03-25,Yes,4.0
+R100737,Sports & Outdoors,Resistance Bands Set,N. Reddy,4,"This exceeded my expectations. The perfect thickness for joint support, and held up great on rocky trails.",2026-05-09,Yes,0.0
+R100755,Home & Kitchen,Ceramic Knife Set,shopper_22,3,"Been using it for a few weeks now and The sturdy and well made, and cooks food evenly every time.",2025-09-06,Yes,5.0
+R100188,Home & Kitchen,Non-Stick Cookware Set,B. Chatterjee,5,"Honestly impressed — The makes my kitchen routine so much faster, and cooks food evenly every time.",2025-10-26,Yes,5.0
+R100251,Electronics,Wireless Earbuds Pro,O. Singh,5,"Been using it for a few weeks now and The battery lasts all day, and sound quality is fantastic.",2026-05-31,Yes,8.0
+R100480,Beauty & Personal Care,Hair Straightener Pro,B. Chatterjee,2,"Wanted to like this but Barely lasted three weeks, and on top of that broke me out within days.",2026-01-05,Yes,1.0
+R100360,Grocery,Organic Rolled Oats 2kg,B. Chatterjee,3,"Average product, met basic expectations but didn't wow me.",2026-04-22,Yes,2.0
+R100651,Beauty & Personal Care,Electric Facial Cleanser,C. Pillai,1,"Wanted to like this but Pump dispenser stopped working, and on top of that smells too strong.",2025-09-20,Yes,11.0
+R100285,Electronics,Bluetooth Speaker Mini,S. Iyer,5,"This exceeded my expectations. The syncs instantly with my phone, and setup took two minutes.",2026-01-07,Yes,7.0
+R100296,Sports & Outdoors,Adjustable Dumbbell Set,R. Gupta,4,"Pleasantly surprised by this one. The held up great on rocky trails, and grip is excellent even when sweaty.",2025-10-16,Yes,2.0
+R100568,Electronics,Wireless Earbuds Pro,O. Singh,5,"Been using it for a few weeks now and The battery lasts all day, and battery lasts all day.",2026-03-30,Yes,0.0
+R100852,Books,The Silent Orchard (Novel),C. Pillai,5,"Pleasantly surprised by this one. The beautifully written and well paced, and practical exercises actually helped.",2026-05-19,Yes,7.0
+R100705,Home & Kitchen,Robot Vacuum X200,S. Iyer,3,"Been using it for a few weeks now and The looks great on the counter, and makes my kitchen routine so much faster.",2025-09-24,No,2.0
+R100625,Beauty & Personal Care,Electric Facial Cleanser,N. Reddy,4,"Average product, met basic expectations but didn't wow me.",2026-04-22,Yes,10.0
+R100743,Home & Kitchen,Stainless Steel Air Fryer,P. Verma,2,"Pretty disappointed with this. Plastic parts feel flimsy, and on top of that leaked water from the base.",2026-05-17,No,11.0
+R100778,Grocery,Herbal Tea Sampler,G. Joshi,1,"Regret buying this — Arrived past the expiration date, and on top of that packaging was crushed on arrival.",2026-03-15,Yes,0.0
+R100619,Books,The Startup Playbook,R. Gupta,1,"Regret buying this — Felt repetitive after the first few chapters, and on top of that felt repetitive after the first few chapters.",2025-12-17,Yes,0.0
+R100324,Electronics,Wireless Earbuds Pro,amazon_customer,5,"Really happy with this purchase. The battery lasts all day, and battery lasts all day.",2026-01-21,Yes,0.0
+R100752,Home & Kitchen,Stainless Steel Air Fryer,N. Reddy,1,"Regret buying this — Leaked water from the base, and on top of that plastic parts feel flimsy.",2025-10-23,Yes,12.0
+R100877,Beauty & Personal Care,Hair Straightener Pro,L. Menon,5,"Been using it for a few weeks now and The absorbs quickly with no greasy residue, and packaging is travel friendly.",2026-03-15,Yes,1.0
+R100362,Home & Kitchen,Stainless Steel Air Fryer,G. Joshi,1,"Regret buying this — Leaked water from the base, and on top of that plastic parts feel flimsy.",2026-05-12,Yes,7.0
+R100218,Home & Kitchen,Ceramic Knife Set,V. Rao,5,"Honestly impressed — The cooks food evenly every time, and makes my kitchen routine so much faster.",2025-10-02,Yes,10.0
+R100239,Books,Atomic Habits Workbook,D'Souza,3,"Been using it for a few weeks now and The print quality and binding are excellent, and recommended it to my whole book club.",2025-12-18,Yes,8.0
+R100504,Electronics,Smartwatch Series 5,shopper_22,5,"Pleasantly surprised by this one. The setup took two minutes, and build quality feels premium.",2026-06-23,Yes,5.0
+R100451,Electronics,Noise Cancelling Headphones,D'Souza,3,,2026-04-11,Yes,9.0
+R100192,Beauty & Personal Care,Rechargeable Trimmer,J. Patel,5,,2026-03-11,Yes,1.0
+R100422,Grocery,Herbal Tea Sampler,M. Fernandes,5,"This exceeded my expectations. The arrived well before the best-by date, and perfect portion size.",2026-04-24,Yes,4.0
+R100191,Beauty & Personal Care,Hair Straightener Pro,review_guru,5,"Honestly impressed — The worth every penny, and worth every penny.",2025-07-31,Yes,9.0
+R100459,Sports & Outdoors,Yoga Mat Extra Thick,C. Pillai,4,"This exceeded my expectations. The easy to set up in under ten minutes, and perfect thickness for joint support.",2025-10-13,Yes,5.0
+R100591,Grocery,Extra Virgin Olive Oil 1L,P. Verma,3,"Not bad, not great — pretty middle of the road.",2025-11-05,No,5.0
+R100132,Books,Mindful Mornings Journal,O. Singh,5,"Really happy with this purchase. The couldn't put it down, and explains complex ideas in a simple way.",2025-09-13,Yes,0.0
+R100299,Electronics,Bluetooth Speaker Mini,K. Nair,5,"Been using it for a few weeks now and The setup took two minutes, and build quality feels premium.",2025-12-15,Yes,16.0
+R100252,Beauty & Personal Care,Vitamin C Serum,B. Chatterjee,4,"Decent for the price, though I've used better.",2026-02-21,Yes,9.0
+R100613,Beauty & Personal Care,Hydrating Face Moisturizer,A. Sharma,4,"Honestly impressed — The lasted longer than similar products I've tried, and lasted longer than similar products I've tried.",2026-04-15,Yes,5.0
+R100263,Sports & Outdoors,Resistance Bands Set,L. Menon,3,"Average product, met basic expectations but didn't wow me.",2026-05-02,Yes,0.0
+R100070,Home & Kitchen,Robot Vacuum X200,shopper_22,5,"Pleasantly surprised by this one. The quieter than I expected, and looks great on the counter.",2026-03-07,Yes,11.0
+R100272,Home & Kitchen,Robot Vacuum X200,amazon_customer,2,"Wanted to like this but Coating started peeling off, and on top of that leaked water from the base.",2025-08-27,Yes,6.0
+R100649,Beauty & Personal Care,Hydrating Face Moisturizer,T. Das,5,"Really happy with this purchase. The absorbs quickly with no greasy residue, and worth every penny.",2026-01-22,Yes,1.0
+R100115,Books,The Startup Playbook,R. Gupta,5,"This exceeded my expectations. The couldn't put it down, and practical exercises actually helped.",2026-05-29,Yes,16.0
+R100297,Home & Kitchen,Ceramic Knife Set,C. Pillai,3,"Average product, met basic expectations but didn't wow me.",2025-07-31,Yes,9.0
+R100798,Electronics,Wireless Earbuds Pro,L. Menon,5,"Honestly impressed — The syncs instantly with my phone, and setup took two minutes.",2026-04-13,No,5.0
+R100707,Sports & Outdoors,Insulated Water Bottle,shopper_22,3,"Not what I expected at all. Poles bent in normal wind, and on top of that material tore after light use.",2026-02-25,Yes,1.0
+R100365,Beauty & Personal Care,Rechargeable Trimmer,S. Iyer,5,"Really happy with this purchase. The lasted longer than similar products I've tried, and skin feels noticeably smoother.",2026-05-07,Yes,1.0
+R100513,Grocery,Cold Brew Coffee Concentrate,review_guru,4,"This exceeded my expectations. The tastes fresh and authentic, and arrived well before the best-by date.",2025-12-30,Yes,12.0
+R100278,Home & Kitchen,Non-Stick Cookware Set,A. Sharma,4,"Been using it for a few weeks now and The makes my kitchen routine so much faster, and cooks food evenly every time.",2026-02-19,Yes,0.0
+R100002,Home & Kitchen,Robot Vacuum X200,S. Iyer,4,"Honestly impressed — The quieter than I expected, and cooks food evenly every time.",2026-04-07,Yes,12.0
+R100229,Beauty & Personal Care,Hydrating Face Moisturizer,G. Joshi,2,"Decent for the price, though I've used better.",2025-12-05,Yes,11.0
+R100352,Home & Kitchen,Robot Vacuum X200,J. Patel,3,"Regret buying this — Stopped heating after two weeks, and on top of that smaller than the listing photos suggested.",2026-02-23,No,6.0
+R100580,Home & Kitchen,Memory Foam Pillow,J. Patel,4,"Really happy with this purchase. The quieter than I expected, and looks great on the counter.",2025-12-22,Yes,8.0
+R100785,Home & Kitchen,Memory Foam Pillow,O. Singh,5,"Really happy with this purchase. The cooks food evenly every time, and quieter than I expected.",2025-12-07,Yes,0.0
+R100199,Home & Kitchen,Stainless Steel Air Fryer,R. Gupta,2,"Works fine so far, will update if anything changes.",2025-11-24,Yes,0.0
+R100449,Beauty & Personal Care,Hair Straightener Pro,V. Rao,1,"Wanted to like this but Caused irritation on sensitive skin, and on top of that barely lasted three weeks.",2026-02-20,Yes,0.0
+R100672,Books,Atomic Habits Workbook,review_guru,5,"Been using it for a few weeks now and The beautifully written and well paced, and beautifully written and well paced.",2026-04-09,Yes,7.0
+R100065,Grocery,Cold Brew Coffee Concentrate,N. Reddy,1,"Not what I expected at all. Jar was leaking inside the box, and on top of that texture was off, seemed stale.",2026-03-21,No,1.0
+R100389,Home & Kitchen,Non-Stick Cookware Set,shopper_22,1,"Not what I expected at all. Way too loud, and on top of that coating started peeling off.",2026-05-18,Yes,0.0
+R100464,Electronics,Noise Cancelling Headphones,R. Gupta,3,"Wanted to like this but Charging case stopped working after a month, and on top of that customer support never responded.",2025-12-03,Yes,0.0
+R100800,Sports & Outdoors,Insulated Water Bottle,review_guru,5,"Pleasantly surprised by this one. The perfect thickness for joint support, and easy to set up in under ten minutes.",2026-05-05,Yes,1.0
+R100396,Home & Kitchen,Memory Foam Pillow,K. Nair,1,"Not what I expected at all. Way too loud, and on top of that plastic parts feel flimsy.",2026-02-19,Yes,8.0
+R100403,Books,The Startup Playbook,B. Chatterjee,1,"Regret buying this — Content is outdated for the price, and on top of that content is outdated for the price.",2026-05-29,Yes,0.0
+R100834,Home & Kitchen,Ceramic Knife Set,N. Reddy,5,"Really happy with this purchase. The looks great on the counter, and looks great on the counter.",2026-04-03,No,10.0
+R100860,Books,History of Ancient Trade,T. Das,5,"Honestly impressed — The recommended it to my whole book club, and couldn't put it down.",2026-02-11,Yes,5.0
+R100273,Electronics,Noise Cancelling Headphones,M. Fernandes,4,"Pleasantly surprised by this one. The battery lasts all day, and setup took two minutes.",2026-03-12,Yes,11.0
+R100645,Electronics,Bluetooth Speaker Mini,T. Das,1,"Regret buying this — Software is buggy and laggy, and on top of that software is buggy and laggy.",2025-12-24,Yes,6.0
+R100518,Books,The Startup Playbook,J. Patel,5,"Really happy with this purchase. The couldn't put it down, and explains complex ideas in a simple way.",2025-11-28,Yes,10.0
+R100693,Sports & Outdoors,Insulated Water Bottle,B. Chatterjee,5,"This exceeded my expectations. The perfect thickness for joint support, and true to size and very comfortable.",2026-05-14,Yes,6.0
+R100177,Beauty & Personal Care,Rechargeable Trimmer,L. Menon,3,"It's okay, does what it says but nothing special.",2026-05-14,No,0.0
+R100300,Books,Mindful Mornings Journal,A. Sharma,5,"Honestly impressed — The recommended it to my whole book club, and print quality and binding are excellent.",2026-05-06,Yes,1.0
+R100037,Grocery,Extra Virgin Olive Oil 1L,R. Gupta,4,,2026-01-24,Yes,0.0
+R100202,Beauty & Personal Care,Rechargeable Trimmer,P. Verma,1,"Regret buying this — Caused irritation on sensitive skin, and on top of that barely lasted three weeks.",2025-12-25,Yes,19.0
+R100236,Books,Modern Python Cookbook,V. Rao,5,"This exceeded my expectations. The practical exercises actually helped, and practical exercises actually helped.",2026-01-03,Yes,8.0
+R100149,Books,The Startup Playbook,D'Souza,5,"Really happy with this purchase. The beautifully written and well paced, and print quality and binding are excellent.",2026-04-29,Yes,0.0
+R100217,Grocery,Herbal Tea Sampler,shopper_22,1,"Regret buying this — Packaging was crushed on arrival, and on top of that texture was off, seemed stale.",2026-04-19,Yes,2.0
+R100223,Grocery,Extra Virgin Olive Oil 1L,amazon_customer,5,"Been using it for a few weeks now and The resealable packaging is handy, and arrived well before the best-by date.",2026-01-22,Yes,7.0
+R100453,Electronics,Bluetooth Speaker Mini,S. Iyer,1,"Wanted to like this but Battery drains way too fast, and on top of that connection keeps dropping.",2026-02-27,Yes,2.0
+R100777,Beauty & Personal Care,Vitamin C Serum,H. Khan,5,"Really happy with this purchase. The worth every penny, and worth every penny.",2026-05-06,Yes,0.0
+R100570,Sports & Outdoors,Camping Tent 4-Person,N. Reddy,5,"Really happy with this purchase. The true to size and very comfortable, and held up great on rocky trails.",2026-01-09,Yes,5.0
+R100336,Home & Kitchen,Stainless Steel Air Fryer,M. Fernandes,2,"Works fine so far, will update if anything changes.",2026-01-22,No,1.0
+R100302,Grocery,Herbal Tea Sampler,D'Souza,3,"Pretty disappointed with this. Much smaller portion than advertised, and on top of that arrived past the expiration date.",2025-10-30,No,0.0
+R100825,Beauty & Personal Care,Rechargeable Trimmer,B. Chatterjee,3,"Regret buying this — Packaging arrived leaking, and on top of that pump dispenser stopped working.",2025-12-23,Yes,1.0
+R100837,Electronics,Bluetooth Speaker Mini,H. Khan,3,"Really happy with this purchase. The great value for the price, and battery lasts all day.",2026-06-01,No,9.0
+R100610,Books,The Silent Orchard (Novel),C. Pillai,4,"Been using it for a few weeks now and The practical exercises actually helped, and print quality and binding are excellent.",2026-04-14,Yes,14.0
+R100844,Electronics,Smartwatch Series 5,T. Das,3,"Works fine so far, will update if anything changes.",2025-10-19,Yes,2.0
+R100375,Beauty & Personal Care,Rechargeable Trimmer,P. Verma,3,"It's okay, does what it says but nothing special.",2026-04-16,Yes,0.0
+R100465,Grocery,Extra Virgin Olive Oil 1L,A. Sharma,3,"It's okay, does what it says but nothing special.",2026-04-27,Yes,10.0
+R100552,Beauty & Personal Care,Hair Straightener Pro,S. Iyer,5,"This exceeded my expectations. The absorbs quickly with no greasy residue, and absorbs quickly with no greasy residue.",2025-08-24,No,0.0
+R100193,Sports & Outdoors,Camping Tent 4-Person,K. Nair,2,"Regret buying this — Material tore after light use, and on top of that poles bent in normal wind.",2026-06-07,Yes,3.0
+R100235,Home & Kitchen,Electric Kettle 1.7L,O. Singh,4,"Really happy with this purchase. The looks great on the counter, and sturdy and well made.",2026-04-08,Yes,1.0
+R100489,Grocery,Almond Butter Jar,M. Fernandes,5,"Been using it for a few weeks now and The will definitely reorder, and perfect portion size.",2025-10-03,Yes,1.0
+R100882,Grocery,Herbal Tea Sampler,T. Das,5,"This exceeded my expectations. The will definitely reorder, and tastes fresh and authentic.",2026-05-18,Yes,4.0
+R100055,Electronics,Portable SSD 1TB,review_guru,1,"Regret buying this — Charging case stopped working after a month, and on top of that charging case stopped working after a month.",2026-04-27,No,0.0
+R100563,Beauty & Personal Care,SPF 50 Sunscreen,J. Patel,5,"Pleasantly surprised by this one. The absorbs quickly with no greasy residue, and absorbs quickly with no greasy residue.",2026-02-03,Yes,3.0
+R100096,Electronics,Bluetooth Speaker Mini,K. Nair,1,"Not what I expected at all. Battery drains way too fast, and on top of that customer support never responded.",2025-09-30,Yes,3.0
+R100141,Home & Kitchen,Ceramic Knife Set,B. Chatterjee,4,"Been using it for a few weeks now and The sturdy and well made, and makes my kitchen routine so much faster.",2026-04-03,No,12.0
+R100635,Electronics,Portable SSD 1TB,R. Gupta,5,"Really happy with this purchase. The setup took two minutes, and great value for the price.",2025-12-02,Yes,1.0
+R100788,Home & Kitchen,Ceramic Knife Set,L. Menon,5,"Really happy with this purchase. The so easy to clean, and quieter than I expected.",2026-04-09,Yes,0.0
+R100598,Grocery,Extra Virgin Olive Oil 1L,C. Pillai,2,"Pretty disappointed with this. Arrived past the expiration date, and on top of that jar was leaking inside the box.",2026-05-17,Yes,7.0
+R100696,Sports & Outdoors,Adjustable Dumbbell Set,G. Joshi,3,"Average product, met basic expectations but didn't wow me.",2026-03-16,Yes,5.0
+R100120,Beauty & Personal Care,SPF 50 Sunscreen,G. Joshi,3,"Works fine so far, will update if anything changes.",2025-12-05,Yes,2.0
+R100510,Electronics,Smartwatch Series 5,shopper_22,2,"Wanted to like this but Battery drains way too fast, and on top of that battery drains way too fast.",2026-04-05,Yes,4.0
+R100062,Electronics,Bluetooth Speaker Mini,amazon_customer,5,"Really happy with this purchase. The setup took two minutes, and syncs instantly with my phone.",2026-01-28,Yes,12.0
+R100692,Books,Mindful Mornings Journal,R. Gupta,4,"Works fine so far, will update if anything changes.",2026-02-02,No,6.0
+R100372,Grocery,Organic Rolled Oats 2kg,amazon_customer,4,"Been using it for a few weeks now and The resealable packaging is handy, and resealable packaging is handy.",2026-01-26,Yes,1.0
+R100003,Electronics,Wireless Earbuds Pro,O. Singh,4,"Been using it for a few weeks now and The sound quality is fantastic, and setup took two minutes.",2025-12-20,Yes,16.0
+R100058,Beauty & Personal Care,Hair Straightener Pro,amazon_customer,5,"This exceeded my expectations. The absorbs quickly with no greasy residue, and gentle even on sensitive skin.",2025-12-25,No,0.0
+R100223,Grocery,Extra Virgin Olive Oil 1L,amazon_customer,5,"Been using it for a few weeks now and The resealable packaging is handy, and arrived well before the best-by date.",2026-01-22,Yes,7.0
+R100729,Electronics,Portable SSD 1TB,H. Khan,4,"Honestly impressed — The setup took two minutes, and sound quality is fantastic.",2026-05-15,Yes,0.0
+R100101,Books,The Startup Playbook,B. Chatterjee,5,"Pleasantly surprised by this one. The practical exercises actually helped, and print quality and binding are excellent.",2026-03-26,Yes,11.0
+R100656,Grocery,Organic Rolled Oats 2kg,A. Sharma,1,"Not what I expected at all. Packaging was crushed on arrival, and on top of that jar was leaking inside the box.",2026-04-06,Yes,5.0
+R100221,Books,History of Ancient Trade,A. Sharma,5,"This exceeded my expectations. The recommended it to my whole book club, and couldn't put it down.",2026-04-16,Yes,3.0
+R100809,Books,History of Ancient Trade,O. Singh,4,"This exceeded my expectations. The practical exercises actually helped, and practical exercises actually helped.",2025-10-31,Yes,5.0
+R100004,Books,The Silent Orchard (Novel),O. Singh,1,"Not what I expected at all. Pages started falling out after a week, and on top of that content is outdated for the price.",2026-05-13,Yes,4.0
+R100052,Beauty & Personal Care,SPF 50 Sunscreen,M. Fernandes,1,"Not what I expected at all. Packaging arrived leaking, and on top of that smells too strong.",2026-04-10,Yes,0.0
+R100017,Grocery,Almond Butter Jar,G. Joshi,5,"Been using it for a few weeks now and The will definitely reorder, and will definitely reorder.",2026-02-11,Yes,1.0
+R100677,Home & Kitchen,Memory Foam Pillow,M. Fernandes,1,"Two weeks in and Coating started peeling off, and on top of that way too loud.",2026-03-04,Yes,5.0
+R100306,Grocery,Extra Virgin Olive Oil 1L,P. Verma,1,"Pretty disappointed with this. Tastes artificial compared to the store version, and on top of that texture was off, seemed stale.",2025-09-19,Yes,0.0
+R100155,Sports & Outdoors,Insulated Water Bottle,S. Iyer,1,"Not what I expected at all. Material tore after light use, and on top of that material tore after light use.",2026-04-30,Yes,0.0
+R100499,Books,Atomic Habits Workbook,review_guru,5,"Really happy with this purchase. The print quality and binding are excellent, and beautifully written and well paced.",2026-02-07,Yes,4.0
+R100616,Home & Kitchen,Memory Foam Pillow,R. Gupta,5,"This exceeded my expectations. The cooks food evenly every time, and looks great on the counter.",2025-09-15,Yes,0.0
+R100248,Sports & Outdoors,Insulated Water Bottle,review_guru,3,"Pretty disappointed with this. Zipper broke on the first trip, and on top of that poles bent in normal wind.",2026-03-09,Yes,8.0
+R100249,Books,Atomic Habits Workbook,P. Verma,5,"Been using it for a few weeks now and The couldn't put it down, and beautifully written and well paced.",2026-03-10,Yes,1.0
+R100358,Beauty & Personal Care,Hair Straightener Pro,amazon_customer,5,"Pleasantly surprised by this one. The packaging is travel friendly, and packaging is travel friendly.",2025-09-05,No,1.0
+R100853,Home & Kitchen,Electric Kettle 1.7L,review_guru,5,"This exceeded my expectations. The looks great on the counter, and so easy to clean.",2025-12-14,Yes,3.0
+R100821,Home & Kitchen,Non-Stick Cookware Set,H. Khan,5,"Honestly impressed — The so easy to clean, and so easy to clean.",2026-06-02,Yes,8.0
+R100775,Electronics,Portable SSD 1TB,R. Gupta,5,"Been using it for a few weeks now and The battery lasts all day, and build quality feels premium.",2025-11-14,Yes,0.0
+R100030,Beauty & Personal Care,Electric Facial Cleanser,O. Singh,4,"Pleasantly surprised by this one. The gentle even on sensitive skin, and packaging is travel friendly.",2026-06-12,Yes,0.0
+R100441,Sports & Outdoors,Yoga Mat Extra Thick,S. Iyer,2,"Regret buying this — Seams started fraying, and on top of that lid doesn't seal properly and it leaks.",2026-03-27,Yes,0.0
+R100881,Grocery,Cold Brew Coffee Concentrate,J. Patel,5,"Honestly impressed — The tastes fresh and authentic, and arrived well before the best-by date.",2025-12-12,No,0.0
+R100117,Home & Kitchen,Memory Foam Pillow,O. Singh,2,"Wanted to like this but Coating started peeling off, and on top of that way too loud.",2025-07-18,No,14.0
+R100690,Beauty & Personal Care,Rechargeable Trimmer,K. Nair,5,"This exceeded my expectations. The skin feels noticeably smoother, and packaging is travel friendly.",2025-08-08,Yes,0.0
+R100116,Grocery,Cold Brew Coffee Concentrate,P. Verma,4,"Honestly impressed — The tastes fresh and authentic, and tastes fresh and authentic.",2026-06-15,Yes,7.0
+R100437,Home & Kitchen,Ceramic Knife Set,review_guru,5,"Honestly impressed — The cooks food evenly every time, and makes my kitchen routine so much faster.",2025-09-29,Yes,0.0
+R100609,Grocery,Extra Virgin Olive Oil 1L,C. Pillai,1,"Pretty disappointed with this. Texture was off, seemed stale, and on top of that texture was off, seemed stale.",2026-01-04,Yes,2.0
+R100509,Home & Kitchen,Stainless Steel Air Fryer,D'Souza,4,"Average product, met basic expectations but didn't wow me.",2025-08-11,Yes,5.0
+R100027,Books,Mindful Mornings Journal,C. Pillai,5,"Really happy with this purchase. The print quality and binding are excellent, and couldn't put it down.",2026-03-10,Yes,12.0
+R100381,Grocery,Almond Butter Jar,A. Sharma,5,"Really happy with this purchase. The resealable packaging is handy, and perfect portion size.",2026-03-23,Yes,5.0
+R100307,Electronics,Portable SSD 1TB,A. Sharma,2,"Wanted to like this but Battery drains way too fast, and on top of that battery drains way too fast.",2025-11-13,No,6.0
+R100419,Grocery,Extra Virgin Olive Oil 1L,T. Das,4,"This exceeded my expectations. The perfect portion size, and perfect portion size.",2026-04-22,No,0.0
+R100866,Books,Modern Python Cookbook,L. Menon,4,"It's okay, does what it says but nothing special.",2026-05-01,Yes,0.0
+R100200,Home & Kitchen,Robot Vacuum X200,shopper_22,4,"Pleasantly surprised by this one. The sturdy and well made, and makes my kitchen routine so much faster.",2026-05-10,Yes,7.0
+R100642,Electronics,4K Streaming Stick,L. Menon,5,"Really happy with this purchase. The great value for the price, and great value for the price.",2026-02-02,Yes,5.0
+R100385,Grocery,Organic Rolled Oats 2kg,N. Reddy,2,"Not bad, not great — pretty middle of the road.",2026-04-21,Yes,3.0
+R100601,Beauty & Personal Care,Vitamin C Serum,review_guru,5,"This exceeded my expectations. The packaging is travel friendly, and skin feels noticeably smoother.",2026-05-01,Yes,0.0
+R100826,Beauty & Personal Care,Hydrating Face Moisturizer,K. Nair,5,"Been using it for a few weeks now and The packaging is travel friendly, and lasted longer than similar products I've tried.",2026-03-27,Yes,0.0
+R100781,Beauty & Personal Care,Hair Straightener Pro,D'Souza,2,"Wanted to like this but Caused irritation on sensitive skin, and on top of that smells too strong.",2026-05-21,No,12.0
+R100467,Books,Modern Python Cookbook,B. Chatterjee,2,"Two weeks in and Pages started falling out after a week, and on top of that editing errors on almost every chapter.",2025-08-04,No,1.0
+R100314,Beauty & Personal Care,Vitamin C Serum,L. Menon,5,"Honestly impressed — The gentle even on sensitive skin, and skin feels noticeably smoother.",2026-03-09,Yes,0.0
+R100540,Beauty & Personal Care,Vitamin C Serum,shopper_22,5,"This exceeded my expectations. The worth every penny, and skin feels noticeably smoother.",2025-08-20,Yes,0.0
+R100280,Home & Kitchen,Non-Stick Cookware Set,review_guru,3,"It's okay, does what it says but nothing special.",2025-12-28,Yes,0.0
+R100867,Grocery,Organic Rolled Oats 2kg,K. Nair,3,"Not what I expected at all. Texture was off, seemed stale, and on top of that much smaller portion than advertised.",2026-05-09,Yes,7.0
+R100353,Home & Kitchen,Stainless Steel Air Fryer,T. Das,3,"Not what I expected at all. Coating started peeling off, and on top of that coating started peeling off.",2025-10-28,Yes,0.0
+R100685,Sports & Outdoors,Trail Running Shoes,R. Gupta,5,"Been using it for a few weeks now and The perfect thickness for joint support, and perfect thickness for joint support.",2026-04-20,Yes,5.0
+R100207,Home & Kitchen,Ceramic Knife Set,shopper_22,1,"Wanted to like this but Stopped heating after two weeks, and on top of that stopped heating after two weeks.",2025-10-15,Yes,12.0
+R100379,Electronics,Wireless Earbuds Pro,S. Iyer,2,"Not what I expected at all. Arrived with a dead pixel, and on top of that connection keeps dropping.",2026-03-12,Yes,1.0
+R100836,Sports & Outdoors,Insulated Water Bottle,N. Reddy,1,"Two weeks in and Zipper broke on the first trip, and on top of that poles bent in normal wind.",2026-05-20,Yes,1.0
+R100723,Books,Atomic Habits Workbook,G. Joshi,4,"It's okay, does what it says but nothing special.",2026-05-08,Yes,11.0
+R100023,Electronics,Wireless Earbuds Pro,T. Das,1,"Wanted to like this but Connection keeps dropping, and on top of that charging case stopped working after a month.",2026-05-09,No,3.0
+R100340,Grocery,Herbal Tea Sampler,M. Fernandes,5,"Really happy with this purchase. The arrived well before the best-by date, and great texture, not overly sweet.",2025-12-11,No,10.0
+R100829,Grocery,Organic Rolled Oats 2kg,B. Chatterjee,3,"Really happy with this purchase. The arrived well before the best-by date, and resealable packaging is handy.",2025-08-02,Yes,0.0
+R100828,Grocery,Organic Rolled Oats 2kg,R. Gupta,1,"Two weeks in and Arrived past the expiration date, and on top of that texture was off, seemed stale.",2026-01-16,Yes,6.0
+R100154,Books,Modern Python Cookbook,shopper_22,1,"Not what I expected at all. Editing errors on almost every chapter, and on top of that content is outdated for the price.",2026-05-17,Yes,0.0
+R100786,Beauty & Personal Care,Electric Facial Cleanser,K. Nair,1,"Regret buying this — Broke me out within days, and on top of that caused irritation on sensitive skin.",2026-05-07,No,1.0
+R100663,Home & Kitchen,Ceramic Knife Set,N. Reddy,3,"Average product, met basic expectations but didn't wow me.",2026-02-24,Yes,0.0
+R100485,Beauty & Personal Care,Electric Facial Cleanser,S. Iyer,1,"Two weeks in and Caused irritation on sensitive skin, and on top of that broke me out within days.",2025-09-21,Yes,2.0
+R100717,Electronics,Bluetooth Speaker Mini,H. Khan,5,"This exceeded my expectations. The sound quality is fantastic, and build quality feels premium.",2026-03-10,No,1.0
+R100492,Grocery,Extra Virgin Olive Oil 1L,amazon_customer,3,"It's okay, does what it says but nothing special.",2025-10-16,Yes,9.0
+R100810,Sports & Outdoors,Yoga Mat Extra Thick,O. Singh,1,"Not what I expected at all. Sizing runs way too small, and on top of that poles bent in normal wind.",2026-03-31,Yes,4.0
+R100581,Home & Kitchen,Memory Foam Pillow,J. Patel,5,"This exceeded my expectations. The so easy to clean, and cooks food evenly every time.",2026-04-22,No,0.0
+R100531,Sports & Outdoors,Adjustable Dumbbell Set,H. Khan,3,"Pretty disappointed with this. Seams started fraying, and on top of that seams started fraying.",2026-02-02,No,2.0
+R100683,Home & Kitchen,Electric Kettle 1.7L,L. Menon,5,"Been using it for a few weeks now and The quieter than I expected, and makes my kitchen routine so much faster.",2026-05-03,Yes,0.0
+R100262,Sports & Outdoors,Insulated Water Bottle,T. Das,3,"Been using it for a few weeks now and The true to size and very comfortable, and grip is excellent even when sweaty.",2026-03-16,Yes,0.0
+R100082,Grocery,Almond Butter Jar,B. Chatterjee,1,"Not what I expected at all. Tastes artificial compared to the store version, and on top of that much smaller portion than advertised.",2025-10-04,Yes,0.0
+R100515,Home & Kitchen,Robot Vacuum X200,A. Sharma,1,"Regret buying this — Way too loud, and on top of that plastic parts feel flimsy.",2026-04-22,Yes,1.0
+R100407,Grocery,Almond Butter Jar,C. Pillai,3,"Really happy with this purchase. The arrived well before the best-by date, and tastes fresh and authentic.",2025-10-26,No,14.0
+R100883,Electronics,Wireless Earbuds Pro,N. Reddy,5,"Honestly impressed — The setup took two minutes, and build quality feels premium.",2025-11-30,Yes,0.0
+R100659,Grocery,Almond Butter Jar,N. Reddy,5,"Honestly impressed — The tastes fresh and authentic, and resealable packaging is handy.",2026-04-07,Yes,4.0
+R100038,Home & Kitchen,Electric Kettle 1.7L,P. Verma,2,"Not what I expected at all. Way too loud, and on top of that way too loud.",2025-12-06,Yes,0.0
+R100417,Grocery,Herbal Tea Sampler,L. Menon,3,"Not bad, not great — pretty middle of the road.",2026-04-06,Yes,0.0
+R100163,Books,Mindful Mornings Journal,shopper_22,1,"Two weeks in and Content is outdated for the price, and on top of that pages started falling out after a week.",2025-09-09,Yes,3.0
+R100333,Beauty & Personal Care,Rechargeable Trimmer,V. Rao,2,"Regret buying this — Caused irritation on sensitive skin, and on top of that broke me out within days.",2026-05-28,Yes,0.0
+R100010,Home & Kitchen,Electric Kettle 1.7L,R. Gupta,4,"Honestly impressed — The sturdy and well made, and cooks food evenly every time.",2025-11-09,Yes,0.0
+R100514,Books,Atomic Habits Workbook,N. Reddy,4,"Honestly impressed — The beautifully written and well paced, and beautifully written and well paced.",2026-05-09,Yes,6.0
+R100319,Beauty & Personal Care,Electric Facial Cleanser,D'Souza,4,"This exceeded my expectations. The gentle even on sensitive skin, and worth every penny.",2026-01-06,Yes,10.0
+R100032,Books,Atomic Habits Workbook,N. Reddy,5,"This exceeded my expectations. The explains complex ideas in a simple way, and recommended it to my whole book club.",2026-02-24,Yes,5.0
+R100523,Grocery,Herbal Tea Sampler,C. Pillai,2,"Not what I expected at all. Texture was off, seemed stale, and on top of that arrived past the expiration date.",2026-01-17,Yes,0.0
+R100802,Books,Atomic Habits Workbook,H. Khan,1,"Regret buying this — Cover arrived bent and creased, and on top of that pages started falling out after a week.",2026-05-02,Yes,15.0
+R100620,Grocery,Extra Virgin Olive Oil 1L,T. Das,2,"Wanted to like this but Texture was off, seemed stale, and on top of that texture was off, seemed stale.",2026-02-27,Yes,9.0
+R100382,Beauty & Personal Care,Electric Facial Cleanser,G. Joshi,3,,2026-03-15,Yes,6.0
+R100281,Books,Mindful Mornings Journal,review_guru,1,"Pretty disappointed with this. Content is outdated for the price, and on top of that pages started falling out after a week.",2026-05-01,Yes,0.0
+R100679,Home & Kitchen,Ceramic Knife Set,L. Menon,5,"Been using it for a few weeks now and The quieter than I expected, and sturdy and well made.",2026-01-14,Yes,7.0
+R100498,Beauty & Personal Care,Electric Facial Cleanser,shopper_22,5,"Been using it for a few weeks now and The packaging is travel friendly, and skin feels noticeably smoother.",2026-05-28,Yes,10.0
+R100822,Electronics,Smartwatch Series 5,A. Sharma,3,"Honestly impressed — The setup took two minutes, and great value for the price.",2025-09-21,No,3.0
+R100618,Electronics,Portable SSD 1TB,G. Joshi,1,"Not what I expected at all. Charging case stopped working after a month, and on top of that customer support never responded.",2026-04-04,Yes,11.0
+R100830,Beauty & Personal Care,Rechargeable Trimmer,O. Singh,3,"Decent for the price, though I've used better.",2026-03-23,Yes,7.0
+R100378,Home & Kitchen,Non-Stick Cookware Set,S. Iyer,5,"Been using it for a few weeks now and The makes my kitchen routine so much faster, and sturdy and well made.",2026-04-23,Yes,1.0
+R100783,Home & Kitchen,Memory Foam Pillow,shopper_22,2,"Wanted to like this but Way too loud, and on top of that leaked water from the base.",2025-10-29,Yes,0.0
+R100840,Electronics,Bluetooth Speaker Mini,C. Pillai,5,"Honestly impressed — The build quality feels premium, and sound quality is fantastic.",2025-10-27,No,9.0
+R100089,Grocery,Cold Brew Coffee Concentrate,M. Fernandes,5,"This exceeded my expectations. The perfect portion size, and tastes fresh and authentic.",2025-12-07,Yes,5.0
+R100213,Home & Kitchen,Memory Foam Pillow,amazon_customer,5,"Been using it for a few weeks now and The sturdy and well made, and makes my kitchen routine so much faster.",2026-04-01,Yes,12.0
+R100321,Sports & Outdoors,Insulated Water Bottle,L. Menon,5,"Been using it for a few weeks now and The true to size and very comfortable, and grip is excellent even when sweaty.",2026-05-02,Yes,0.0
+R100765,Books,History of Ancient Trade,H. Khan,2,"Pretty disappointed with this. Cover arrived bent and creased, and on top of that felt repetitive after the first few chapters.",2026-03-24,Yes,0.0
+R100133,Sports & Outdoors,Yoga Mat Extra Thick,H. Khan,1,"Regret buying this — Sizing runs way too small, and on top of that material tore after light use.",2025-10-20,Yes,6.0
+R100346,Home & Kitchen,Robot Vacuum X200,L. Menon,5,"Honestly impressed — The looks great on the counter, and looks great on the counter.",2025-12-31,Yes,0.0
+R100043,Grocery,Almond Butter Jar,amazon_customer,5,"Honestly impressed — The resealable packaging is handy, and will definitely reorder.",2026-04-07,Yes,0.0
+R100007,Grocery,Extra Virgin Olive Oil 1L,J. Patel,5,"Honestly impressed — The great texture, not overly sweet, and will definitely reorder.",2025-12-08,Yes,10.0
+R100668,Electronics,Wireless Earbuds Pro,C. Pillai,5,"Pleasantly surprised by this one. The syncs instantly with my phone, and great value for the price.",2026-01-13,Yes,0.0
+R100320,Home & Kitchen,Electric Kettle 1.7L,B. Chatterjee,5,"Honestly impressed — The cooks food evenly every time, and so easy to clean.",2026-02-15,Yes,0.0
+R100744,Beauty & Personal Care,Rechargeable Trimmer,O. Singh,5,"Pleasantly surprised by this one. The skin feels noticeably smoother, and gentle even on sensitive skin.",2025-12-19,Yes,0.0
+R100187,Sports & Outdoors,Trail Running Shoes,D'Souza,1,"Regret buying this — Material tore after light use, and on top of that sizing runs way too small.",2026-04-14,No,6.0
+R100587,Books,Modern Python Cookbook,L. Menon,5,"Honestly impressed — The beautifully written and well paced, and beautifully written and well paced.",2026-03-12,Yes,0.0
+R100122,Sports & Outdoors,Resistance Bands Set,K. Nair,5,"Been using it for a few weeks now and The grip is excellent even when sweaty, and grip is excellent even when sweaty.",2025-09-25,Yes,0.0
+R100040,Home & Kitchen,Memory Foam Pillow,V. Rao,5,"This exceeded my expectations. The cooks food evenly every time, and cooks food evenly every time.",2026-04-13,Yes,0.0
+R100304,Sports & Outdoors,Camping Tent 4-Person,H. Khan,5,"This exceeded my expectations. The perfect thickness for joint support, and perfect thickness for joint support.",2026-02-04,Yes,0.0
+R100031,Beauty & Personal Care,Rechargeable Trimmer,R. Gupta,1,"Pretty disappointed with this. Smells too strong, and on top of that pump dispenser stopped working.",2026-04-16,Yes,2.0
+R100780,Sports & Outdoors,Yoga Mat Extra Thick,V. Rao,3,"Pretty disappointed with this. Lid doesn't seal properly and it leaks, and on top of that material tore after light use.",2026-02-10,Yes,9.0
+R100172,Home & Kitchen,Stainless Steel Air Fryer,B. Chatterjee,2,"Average product, met basic expectations but didn't wow me.",2025-09-01,Yes,5.0
+R100284,Books,The Startup Playbook,O. Singh,2,"Decent for the price, though I've used better.",2026-03-24,Yes,6.0
+R100430,Electronics,Wireless Earbuds Pro,C. Pillai,5,"Really happy with this purchase. The battery lasts all day, and setup took two minutes.",2026-05-01,No,0.0
+R100806,Grocery,Cold Brew Coffee Concentrate,H. Khan,5,"Honestly impressed — The resealable packaging is handy, and tastes fresh and authentic.",2025-10-20,Yes,2.0
+R100240,Grocery,Extra Virgin Olive Oil 1L,V. Rao,3,"Not bad, not great — pretty middle of the road.",2025-11-16,Yes,0.0
+R100850,Sports & Outdoors,Adjustable Dumbbell Set,P. Verma,5,"Been using it for a few weeks now and The kept water cold for over 24 hours, and grip is excellent even when sweaty.",2026-02-15,Yes,0.0
+R100174,Home & Kitchen,Memory Foam Pillow,P. Verma,2,"Regret buying this — Smaller than the listing photos suggested, and on top of that way too loud.",2026-06-01,Yes,6.0
+R100715,Grocery,Herbal Tea Sampler,H. Khan,5,"Really happy with this purchase. The will definitely reorder, and resealable packaging is handy.",2026-01-14,Yes,7.0
+R100817,Home & Kitchen,Stainless Steel Air Fryer,K. Nair,5,"Really happy with this purchase. The quieter than I expected, and sturdy and well made.",2026-02-01,Yes,11.0
+R100245,Sports & Outdoors,Adjustable Dumbbell Set,P. Verma,5,"This exceeded my expectations. The held up great on rocky trails, and held up great on rocky trails.",2025-12-31,Yes,2.0
+R100056,Home & Kitchen,Non-Stick Cookware Set,amazon_customer,1,"Not what I expected at all. Smaller than the listing photos suggested, and on top of that stopped heating after two weeks.",2026-04-12,Yes,18.0
+R100528,Beauty & Personal Care,Vitamin C Serum,C. Pillai,5,"This exceeded my expectations. The packaging is travel friendly, and packaging is travel friendly.",2025-11-10,Yes,1.0
+R100071,Grocery,Protein Bars Variety Pack,T. Das,5,"This exceeded my expectations. The resealable packaging is handy, and resealable packaging is handy.",2026-01-05,Yes,3.0
+R100682,Beauty & Personal Care,Vitamin C Serum,N. Reddy,1,"Two weeks in and Barely lasted three weeks, and on top of that broke me out within days.",2026-02-02,Yes,1.0
+R100145,Books,Atomic Habits Workbook,D'Souza,2,"Pretty disappointed with this. Cover arrived bent and creased, and on top of that pages started falling out after a week.",2026-06-11,Yes,0.0
+R100090,Sports & Outdoors,Adjustable Dumbbell Set,N. Reddy,5,"Pleasantly surprised by this one. The held up great on rocky trails, and perfect thickness for joint support.",2026-02-02,Yes,0.0
+R100166,Grocery,Protein Bars Variety Pack,T. Das,5,"Really happy with this purchase. The resealable packaging is handy, and great texture, not overly sweet.",2026-05-13,Yes,1.0
+R100392,Electronics,Portable SSD 1TB,R. Gupta,5,"This exceeded my expectations. The great value for the price, and setup took two minutes.",2025-10-12,Yes,15.0
+R100893,Grocery,Almond Butter Jar,T. Das,5,"Honestly impressed — The resealable packaging is handy, and tastes fresh and authentic.",2026-02-01,Yes,8.0
+R100170,Beauty & Personal Care,Rechargeable Trimmer,H. Khan,5,"This exceeded my expectations. The lasted longer than similar products I've tried, and gentle even on sensitive skin.",2025-11-14,Yes,0.0
+R100310,Sports & Outdoors,Camping Tent 4-Person,R. Gupta,5,"Pleasantly surprised by this one. The true to size and very comfortable, and kept water cold for over 24 hours.",2026-05-15,Yes,11.0
+R100361,Home & Kitchen,Robot Vacuum X200,G. Joshi,5,"Pleasantly surprised by this one. The sturdy and well made, and looks great on the counter.",2026-05-09,Yes,0.0
+R100359,Sports & Outdoors,Insulated Water Bottle,L. Menon,3,"Decent for the price, though I've used better.",2026-01-04,Yes,7.0
+R100093,Beauty & Personal Care,Electric Facial Cleanser,D'Souza,1,"Two weeks in and Caused irritation on sensitive skin, and on top of that barely lasted three weeks.",2026-05-10,No,0.0
+R100322,Home & Kitchen,Non-Stick Cookware Set,V. Rao,5,"Pleasantly surprised by this one. The cooks food evenly every time, and looks great on the counter.",2026-01-28,Yes,0.0
+R100420,Sports & Outdoors,Trail Running Shoes,R. Gupta,4,"Really happy with this purchase. The kept water cold for over 24 hours, and kept water cold for over 24 hours.",2026-01-23,Yes,1.0
+R100412,Grocery,Cold Brew Coffee Concentrate,V. Rao,2,"Wanted to like this but Jar was leaking inside the box, and on top of that much smaller portion than advertised.",2026-05-21,Yes,0.0
+R100874,Electronics,Noise Cancelling Headphones,O. Singh,4,"Honestly impressed — The battery lasts all day, and sound quality is fantastic.",2026-02-20,Yes,17.0
+R100796,Grocery,Protein Bars Variety Pack,L. Menon,2,"Regret buying this — Texture was off, seemed stale, and on top of that packaging was crushed on arrival.",2025-10-06,Yes,0.0
+R100681,Grocery,Protein Bars Variety Pack,T. Das,5,"Pleasantly surprised by this one. The perfect portion size, and perfect portion size.",2026-01-01,No,0.0
+R100376,Beauty & Personal Care,Electric Facial Cleanser,shopper_22,4,,2025-09-16,Yes,0.0
+R100395,Electronics,4K Streaming Stick,C. Pillai,5,"Really happy with this purchase. The battery lasts all day, and sound quality is fantastic.",2026-02-19,Yes,9.0
+R100243,Sports & Outdoors,Adjustable Dumbbell Set,A. Sharma,1,"Pretty disappointed with this. Material tore after light use, and on top of that material tore after light use.",2026-03-02,Yes,0.0
+R100749,Grocery,Herbal Tea Sampler,J. Patel,5,"This exceeded my expectations. The tastes fresh and authentic, and tastes fresh and authentic.",2026-01-10,Yes,9.0
+R100087,Grocery,Herbal Tea Sampler,V. Rao,5,"Been using it for a few weeks now and The arrived well before the best-by date, and tastes fresh and authentic.",2026-03-22,Yes,8.0
+R100214,Sports & Outdoors,Insulated Water Bottle,B. Chatterjee,5,"Pleasantly surprised by this one. The grip is excellent even when sweaty, and true to size and very comfortable.",2026-04-18,No,0.0
+R100890,Electronics,Portable SSD 1TB,R. Gupta,5,"Pleasantly surprised by this one. The great value for the price, and great value for the price.",2026-04-26,Yes,5.0
+R100344,Electronics,Portable SSD 1TB,review_guru,4,"Pleasantly surprised by this one. The build quality feels premium, and battery lasts all day.",2026-05-26,No,0.0
+R100173,Books,The Silent Orchard (Novel),V. Rao,5,"Honestly impressed — The explains complex ideas in a simple way, and recommended it to my whole book club.",2026-01-21,Yes,0.0
+R100771,Home & Kitchen,Electric Kettle 1.7L,R. Gupta,5,"Really happy with this purchase. The looks great on the counter, and makes my kitchen routine so much faster.",2026-02-07,Yes,0.0
+R100719,Grocery,Cold Brew Coffee Concentrate,D'Souza,3,"Decent for the price, though I've used better.",2025-11-14,Yes,8.0
+R100291,Grocery,Organic Rolled Oats 2kg,B. Chatterjee,4,"Really happy with this purchase. The tastes fresh and authentic, and will definitely reorder.",2025-08-12,No,1.0
+R100425,Home & Kitchen,Ceramic Knife Set,D'Souza,3,"Two weeks in and Plastic parts feel flimsy, and on top of that coating started peeling off.",2026-01-24,Yes,4.0
+R100888,Home & Kitchen,Robot Vacuum X200,R. Gupta,2,"Pretty disappointed with this. Leaked water from the base, and on top of that plastic parts feel flimsy.",2026-01-26,Yes,4.0
+R100118,Home & Kitchen,Memory Foam Pillow,A. Sharma,5,"This exceeded my expectations. The so easy to clean, and cooks food evenly every time.",2025-10-30,Yes,5.0
+R100119,Home & Kitchen,Non-Stick Cookware Set,R. Gupta,5,"Really happy with this purchase. The so easy to clean, and looks great on the counter.",2026-04-16,Yes,0.0
+R100709,Home & Kitchen,Robot Vacuum X200,O. Singh,5,"Honestly impressed — The looks great on the counter, and quieter than I expected.",2026-03-22,Yes,0.0
+R100000,Electronics,Wireless Earbuds Pro,R. Gupta,1,"Regret buying this — Connection keeps dropping, and on top of that connection keeps dropping.",2026-04-03,No,9.0
+R100394,Home & Kitchen,Stainless Steel Air Fryer,amazon_customer,5,"Been using it for a few weeks now and The sturdy and well made, and sturdy and well made.",2026-04-05,Yes,0.0
+R100401,Home & Kitchen,Memory Foam Pillow,B. Chatterjee,1,"Not what I expected at all. Smaller than the listing photos suggested, and on top of that coating started peeling off.",2026-04-27,Yes,8.0
+R100404,Home & Kitchen,Robot Vacuum X200,V. Rao,5,"This exceeded my expectations. The makes my kitchen routine so much faster, and makes my kitchen routine so much faster.",2026-04-10,Yes,4.0
+R100558,Sports & Outdoors,Resistance Bands Set,J. Patel,1,"Pretty disappointed with this. Material tore after light use, and on top of that lid doesn't seal properly and it leaks.",2025-11-24,Yes,11.0
+R100565,Sports & Outdoors,Camping Tent 4-Person,C. Pillai,1,"Pretty disappointed with this. Material tore after light use, and on top of that lid doesn't seal properly and it leaks.",2026-03-30,Yes,3.0
+R100162,Sports & Outdoors,Adjustable Dumbbell Set,S. Iyer,5,"Honestly impressed — The true to size and very comfortable, and kept water cold for over 24 hours.",2026-03-31,Yes,6.0
+R100114,Books,History of Ancient Trade,B. Chatterjee,1,"Regret buying this — Pages started falling out after a week, and on top of that ending felt rushed and unsatisfying.",2026-02-09,Yes,0.0
+R100150,Grocery,Herbal Tea Sampler,H. Khan,4,"It's okay, does what it says but nothing special.",2026-02-25,Yes,0.0
+R100532,Home & Kitchen,Ceramic Knife Set,amazon_customer,2,"Works fine so far, will update if anything changes.",2025-09-17,Yes,0.0
+R100526,Books,Mindful Mornings Journal,N. Reddy,3,"Pleasantly surprised by this one. The practical exercises actually helped, and print quality and binding are excellent.",2026-01-18,Yes,4.0
+R100368,Grocery,Almond Butter Jar,V. Rao,2,"Not bad, not great — pretty middle of the road.",2026-02-13,Yes,1.0
+R100477,Beauty & Personal Care,Hydrating Face Moisturizer,shopper_22,2,"Pretty disappointed with this. Broke me out within days, and on top of that broke me out within days.",2026-03-20,Yes,8.0
+R100896,Beauty & Personal Care,Vitamin C Serum,P. Verma,5,"Honestly impressed — The packaging is travel friendly, and gentle even on sensitive skin.",2026-02-24,Yes,5.0
+R100534,Books,The Silent Orchard (Novel),K. Nair,2,"Wanted to like this but Cover arrived bent and creased, and on top of that felt repetitive after the first few chapters.",2025-10-31,Yes,2.0
+R100869,Beauty & Personal Care,Hydrating Face Moisturizer,B. Chatterjee,5,"Been using it for a few weeks now and The worth every penny, and gentle even on sensitive skin.",2026-05-06,Yes,0.0
+R100258,Home & Kitchen,Electric Kettle 1.7L,M. Fernandes,5,"This exceeded my expectations. The quieter than I expected, and quieter than I expected.",2025-11-15,Yes,0.0
+R100770,Electronics,Wireless Earbuds Pro,B. Chatterjee,5,"Been using it for a few weeks now and The great value for the price, and setup took two minutes.",2026-04-19,Yes,5.0
+R100135,Beauty & Personal Care,Electric Facial Cleanser,shopper_22,3,"Decent for the price, though I've used better.",2026-04-17,Yes,0.0
+R100841,Electronics,4K Streaming Stick,B. Chatterjee,2,"It's okay, does what it says but nothing special.",2025-09-17,Yes,1.0
+R100739,Grocery,Herbal Tea Sampler,J. Patel,1,"Regret buying this — Packaging was crushed on arrival, and on top of that texture was off, seemed stale.",2026-03-26,Yes,3.0
+R100725,Books,Atomic Habits Workbook,L. Menon,5,"This exceeded my expectations. The practical exercises actually helped, and explains complex ideas in a simple way.",2026-05-05,Yes,0.0
+R100501,Grocery,Extra Virgin Olive Oil 1L,N. Reddy,2,"Regret buying this — Tastes artificial compared to the store version, and on top of that texture was off, seemed stale.",2026-02-01,No,14.0
+R100592,Beauty & Personal Care,Hair Straightener Pro,D'Souza,5,"Pleasantly surprised by this one. The worth every penny, and worth every penny.",2026-02-11,Yes,0.0
+R100343,Sports & Outdoors,Camping Tent 4-Person,J. Patel,5,"Pleasantly surprised by this one. The kept water cold for over 24 hours, and held up great on rocky trails.",2025-12-30,Yes,9.0
+R100700,Electronics,4K Streaming Stick,shopper_22,2,"Works fine so far, will update if anything changes.",2026-01-20,Yes,0.0
+R100564,Sports & Outdoors,Insulated Water Bottle,K. Nair,3,"Average product, met basic expectations but didn't wow me.",2026-06-01,Yes,4.0
+R100293,Grocery,Almond Butter Jar,S. Iyer,5,"This exceeded my expectations. The tastes fresh and authentic, and resealable packaging is handy.",2025-09-15,Yes,0.0
+R100364,Grocery,Organic Rolled Oats 2kg,B. Chatterjee,5,"Really happy with this purchase. The great texture, not overly sweet, and resealable packaging is handy.",2025-11-19,No,0.0
+R100569,Grocery,Herbal Tea Sampler,D'Souza,2,"Regret buying this — Arrived past the expiration date, and on top of that arrived past the expiration date.",2026-01-20,Yes,0.0
+R100014,Home & Kitchen,Non-Stick Cookware Set,O. Singh,4,"Pleasantly surprised by this one. The makes my kitchen routine so much faster, and makes my kitchen routine so much faster.",2026-01-08,Yes,15.0
+R100086,Grocery,Protein Bars Variety Pack,N. Reddy,5,"Honestly impressed — The tastes fresh and authentic, and arrived well before the best-by date.",2026-01-07,No,0.0
+R100370,Beauty & Personal Care,Rechargeable Trimmer,N. Reddy,5,"Really happy with this purchase. The gentle even on sensitive skin, and skin feels noticeably smoother.",2026-03-26,No,3.0
+R100165,Beauty & Personal Care,Rechargeable Trimmer,shopper_22,3,"Wanted to like this but Packaging arrived leaking, and on top of that barely lasted three weeks.",2026-03-24,Yes,5.0
+R100856,Home & Kitchen,Electric Kettle 1.7L,O. Singh,5,"Honestly impressed — The sturdy and well made, and looks great on the counter.",2026-02-05,Yes,12.0
+R100335,Books,Atomic Habits Workbook,D'Souza,5,"Pleasantly surprised by this one. The beautifully written and well paced, and recommended it to my whole book club.",2025-09-20,Yes,4.0
+R100059,Electronics,Noise Cancelling Headphones,M. Fernandes,1,"Two weeks in and Battery drains way too fast, and on top of that arrived with a dead pixel.",2026-04-23,Yes,9.0
+R100354,Sports & Outdoors,Trail Running Shoes,N. Reddy,2,"Average product, met basic expectations but didn't wow me.",2026-01-06,Yes,4.0
+R100424,Beauty & Personal Care,Electric Facial Cleanser,review_guru,5,"This exceeded my expectations. The absorbs quickly with no greasy residue, and packaging is travel friendly.",2026-05-01,No,12.0
+R100292,Sports & Outdoors,Yoga Mat Extra Thick,K. Nair,3,"Really happy with this purchase. The held up great on rocky trails, and kept water cold for over 24 hours.",2026-05-12,Yes,12.0
+R100041,Books,Atomic Habits Workbook,G. Joshi,5,"This exceeded my expectations. The couldn't put it down, and recommended it to my whole book club.",2026-05-22,Yes,0.0
+R100329,Home & Kitchen,Ceramic Knife Set,V. Rao,2,"Two weeks in and Stopped heating after two weeks, and on top of that smaller than the listing photos suggested.",2026-02-18,Yes,15.0
+R100429,Grocery,Protein Bars Variety Pack,K. Nair,4,"It's okay, does what it says but nothing special.",2025-08-21,Yes,8.0
+R100079,Grocery,Herbal Tea Sampler,L. Menon,1,"Not what I expected at all. Tastes artificial compared to the store version, and on top of that arrived past the expiration date.",2026-04-08,Yes,4.0
+R100028,Home & Kitchen,Ceramic Knife Set,L. Menon,5,"This exceeded my expectations. The so easy to clean, and quieter than I expected.",2026-02-12,No,4.0
+R100254,Electronics,Portable SSD 1TB,K. Nair,4,"Pleasantly surprised by this one. The build quality feels premium, and great value for the price.",2026-04-15,Yes,4.0
+R100680,Books,The Silent Orchard (Novel),H. Khan,2,"Wanted to like this but Ending felt rushed and unsatisfying, and on top of that cover arrived bent and creased.",2026-04-27,Yes,9.0
+R100458,Grocery,Cold Brew Coffee Concentrate,H. Khan,3,"Two weeks in and Much smaller portion than advertised, and on top of that arrived past the expiration date.",2026-02-28,Yes,11.0
+R100383,Sports & Outdoors,Resistance Bands Set,K. Nair,5,"Honestly impressed — The easy to set up in under ten minutes, and easy to set up in under ten minutes.",2026-01-13,No,0.0
+R100313,Home & Kitchen,Electric Kettle 1.7L,B. Chatterjee,5,"Honestly impressed — The cooks food evenly every time, and sturdy and well made.",2026-05-09,Yes,9.0
+R100084,Books,The Silent Orchard (Novel),N. Reddy,5,"Pleasantly surprised by this one. The practical exercises actually helped, and print quality and binding are excellent.",2025-11-20,Yes,0.0
+R100136,Books,The Startup Playbook,V. Rao,4,"Pleasantly surprised by this one. The print quality and binding are excellent, and print quality and binding are excellent.",2025-09-29,No,5.0
+R100111,Beauty & Personal Care,SPF 50 Sunscreen,B. Chatterjee,2,"Wanted to like this but Packaging arrived leaking, and on top of that broke me out within days.",2026-05-18,Yes,5.0
+R100194,Books,Modern Python Cookbook,G. Joshi,5,"Pleasantly surprised by this one. The explains complex ideas in a simple way, and print quality and binding are excellent.",2025-09-06,Yes,1.0
+R100178,Grocery,Extra Virgin Olive Oil 1L,G. Joshi,4,"Average product, met basic expectations but didn't wow me.",2025-12-06,No,5.0
+R100807,Beauty & Personal Care,Electric Facial Cleanser,K. Nair,5,"This exceeded my expectations. The lasted longer than similar products I've tried, and lasted longer than similar products I've tried.",2025-11-04,Yes,11.0
+R100496,Grocery,Extra Virgin Olive Oil 1L,review_guru,2,"Two weeks in and Packaging was crushed on arrival, and on top of that much smaller portion than advertised.",2026-01-03,Yes,0.0
+R100129,Books,Mindful Mornings Journal,N. Reddy,3,"Two weeks in and Pages started falling out after a week, and on top of that content is outdated for the price.",2025-08-27,Yes,0.0
+R100337,Beauty & Personal Care,Hydrating Face Moisturizer,shopper_22,4,"Pleasantly surprised by this one. The worth every penny, and gentle even on sensitive skin.",2026-03-28,Yes,5.0
+R100124,Grocery,Herbal Tea Sampler,H. Khan,3,"Wanted to like this but Packaging was crushed on arrival, and on top of that packaging was crushed on arrival.",2026-01-12,Yes,1.0
+R100870,Books,Atomic Habits Workbook,V. Rao,5,"This exceeded my expectations. The recommended it to my whole book club, and couldn't put it down.",2026-01-12,Yes,1.0
+R100226,Home & Kitchen,Ceramic Knife Set,A. Sharma,5,"Really happy with this purchase. The cooks food evenly every time, and looks great on the counter.",2025-12-12,Yes,0.0
+R100268,Grocery,Herbal Tea Sampler,C. Pillai,1,"Wanted to like this but Packaging was crushed on arrival, and on top of that tastes artificial compared to the store version.",2026-04-05,Yes,10.0
+R100885,Grocery,Extra Virgin Olive Oil 1L,review_guru,5,"Been using it for a few weeks now and The arrived well before the best-by date, and arrived well before the best-by date.",2026-03-30,Yes,12.0
+R100103,Grocery,Almond Butter Jar,shopper_22,3,"Been using it for a few weeks now and The resealable packaging is handy, and great texture, not overly sweet.",2025-10-18,Yes,3.0
+R100776,Sports & Outdoors,Yoga Mat Extra Thick,B. Chatterjee,3,"Not bad, not great — pretty middle of the road.",2026-03-14,Yes,0.0
+R100594,Beauty & Personal Care,SPF 50 Sunscreen,C. Pillai,5,"Really happy with this purchase. The lasted longer than similar products I've tried, and packaging is travel friendly.",2026-02-01,Yes,0.0
+R100227,Grocery,Organic Rolled Oats 2kg,amazon_customer,4,"Average product, met basic expectations but didn't wow me.",2026-02-08,Yes,
+R100805,Grocery,Protein Bars Variety Pack,R. Gupta,3,"Wanted to like this but Texture was off, seemed stale, and on top of that much smaller portion than advertised.",2026-04-06,Yes,10.0
+R100301,Home & Kitchen,Ceramic Knife Set,P. Verma,1,"Not what I expected at all. Way too loud, and on top of that leaked water from the base.",2026-02-22,Yes,10.0
+R100275,Electronics,Portable SSD 1TB,L. Menon,1,"Regret buying this — Charging case stopped working after a month, and on top of that software is buggy and laggy.",2026-05-20,Yes,0.0
+R100126,Sports & Outdoors,Adjustable Dumbbell Set,review_guru,5,"This exceeded my expectations. The kept water cold for over 24 hours, and easy to set up in under ten minutes.",2026-03-09,Yes,0.0
+R100405,Beauty & Personal Care,Rechargeable Trimmer,R. Gupta,5,"This exceeded my expectations. The packaging is travel friendly, and packaging is travel friendly.",2025-09-10,Yes,0.0
+R100812,Grocery,Almond Butter Jar,review_guru,4,"Works fine so far, will update if anything changes.",2025-10-06,No,0.0
+R100036,Sports & Outdoors,Camping Tent 4-Person,S. Iyer,3,"Wanted to like this but Sizing runs way too small, and on top of that sizing runs way too small.",2026-05-12,Yes,3.0
+R100139,Grocery,Almond Butter Jar,R. Gupta,5,"Pleasantly surprised by this one. The resealable packaging is handy, and great texture, not overly sweet.",2026-03-02,Yes,3.0
+R100303,Home & Kitchen,Robot Vacuum X200,M. Fernandes,3,"It's okay, does what it says but nothing special.",2025-08-09,Yes,1.0
+R100267,Sports & Outdoors,Insulated Water Bottle,P. Verma,1,"Not what I expected at all. Zipper broke on the first trip, and on top of that zipper broke on the first trip.",2026-02-25,Yes,0.0
+R100533,Books,The Startup Playbook,amazon_customer,5,"Pleasantly surprised by this one. The explains complex ideas in a simple way, and couldn't put it down.",2026-06-06,Yes,11.0
+R100545,Electronics,Wireless Earbuds Pro,L. Menon,2,"Average product, met basic expectations but didn't wow me.",2026-01-10,Yes,2.0
+R100212,Electronics,Portable SSD 1TB,S. Iyer,5,"Pleasantly surprised by this one. The great value for the price, and build quality feels premium.",2025-08-09,Yes,1.0
+R100468,Beauty & Personal Care,Hydrating Face Moisturizer,P. Verma,1,"Pretty disappointed with this. Caused irritation on sensitive skin, and on top of that caused irritation on sensitive skin.",2026-03-21,Yes,0.0
+R100198,Books,Mindful Mornings Journal,S. Iyer,2,"Wanted to like this but Ending felt rushed and unsatisfying, and on top of that pages started falling out after a week.",2026-02-28,Yes,4.0
+R100527,Beauty & Personal Care,SPF 50 Sunscreen,L. Menon,3,"Really happy with this purchase. The packaging is travel friendly, and absorbs quickly with no greasy residue.",2025-07-28,No,3.0
+R100791,Books,History of Ancient Trade,H. Khan,5,"Pleasantly surprised by this one. The explains complex ideas in a simple way, and practical exercises actually helped.",2026-05-15,No,10.0
+R100241,Grocery,Organic Rolled Oats 2kg,J. Patel,3,"Two weeks in and Arrived past the expiration date, and on top of that arrived past the expiration date.",2026-04-20,Yes,4.0
+R100342,Grocery,Organic Rolled Oats 2kg,S. Iyer,4,"Really happy with this purchase. The arrived well before the best-by date, and arrived well before the best-by date.",2026-05-13,Yes,0.0
+R100549,Home & Kitchen,Electric Kettle 1.7L,T. Das,2,"Wanted to like this but Plastic parts feel flimsy, and on top of that plastic parts feel flimsy.",2026-05-08,Yes,1.0
+R100386,Electronics,Noise Cancelling Headphones,R. Gupta,1,"Pretty disappointed with this. Customer support never responded, and on top of that battery drains way too fast.",2026-02-02,Yes,0.0
+R100782,Grocery,Protein Bars Variety Pack,amazon_customer,2,"Average product, met basic expectations but didn't wow me.",2026-06-01,Yes,0.0
+R100206,Home & Kitchen,Memory Foam Pillow,R. Gupta,5,"This exceeded my expectations. The makes my kitchen routine so much faster, and looks great on the counter.",2026-03-21,Yes,4.0
+R100295,Sports & Outdoors,Adjustable Dumbbell Set,R. Gupta,4,"It's okay, does what it says but nothing special.",2026-06-14,Yes,7.0
+R100699,Electronics,Bluetooth Speaker Mini,S. Iyer,3,"Wanted to like this but Customer support never responded, and on top of that connection keeps dropping.",2026-05-16,Yes,3.0
+R100073,Home & Kitchen,Non-Stick Cookware Set,review_guru,5,"Pleasantly surprised by this one. The quieter than I expected, and so easy to clean.",2025-10-28,Yes,0.0
+R100676,Electronics,4K Streaming Stick,O. Singh,1,"Two weeks in and Battery drains way too fast, and on top of that arrived with a dead pixel.",2026-05-04,Yes,5.0
+R100104,Books,Modern Python Cookbook,A. Sharma,5,"This exceeded my expectations. The couldn't put it down, and recommended it to my whole book club.",2026-03-10,Yes,3.0
+R100643,Home & Kitchen,Ceramic Knife Set,S. Iyer,5,"This exceeded my expectations. The makes my kitchen routine so much faster, and sturdy and well made.",2026-03-20,Yes,0.0
+R100874,Electronics,Noise Cancelling Headphones,O. Singh,4,"Honestly impressed — The battery lasts all day, and sound quality is fantastic.",2026-02-20,Yes,17.0
+R100016,Home & Kitchen,Electric Kettle 1.7L,O. Singh,1,"Not what I expected at all. Plastic parts feel flimsy, and on top of that coating started peeling off.",2026-02-04,Yes,0.0
+R100439,Beauty & Personal Care,SPF 50 Sunscreen,C. Pillai,1,"Regret buying this — Packaging arrived leaking, and on top of that caused irritation on sensitive skin.",2026-01-19,Yes,0.0
+R100091,Sports & Outdoors,Trail Running Shoes,M. Fernandes,4,"Honestly impressed — The easy to set up in under ten minutes, and perfect thickness for joint support.",2025-12-24,Yes,5.0
+R100088,Electronics,4K Streaming Stick,B. Chatterjee,3,"Regret buying this — Software is buggy and laggy, and on top of that connection keeps dropping.",2026-05-12,Yes,12.0
+R100450,Electronics,Bluetooth Speaker Mini,G. Joshi,1,"Wanted to like this but Charging case stopped working after a month, and on top of that connection keeps dropping.",2026-03-27,Yes,6.0
+R100102,Electronics,Smartwatch Series 5,S. Iyer,4,"Decent for the price, though I've used better.",2025-09-30,No,9.0
+R100238,Home & Kitchen,Stainless Steel Air Fryer,C. Pillai,4,"Decent for the price, though I've used better.",2026-03-13,Yes,7.0
+R100655,Electronics,Smartwatch Series 5,G. Joshi,2,"Pretty disappointed with this. Battery drains way too fast, and on top of that charging case stopped working after a month.",2025-08-31,Yes,2.0
+R100246,Grocery,Extra Virgin Olive Oil 1L,review_guru,5,"Really happy with this purchase. The tastes fresh and authentic, and arrived well before the best-by date.",2026-02-17,Yes,3.0
+R100671,Grocery,Herbal Tea Sampler,K. Nair,4,"This exceeded my expectations. The great texture, not overly sweet, and great texture, not overly sweet.",2025-11-12,Yes,1.0
+R100157,Home & Kitchen,Robot Vacuum X200,A. Sharma,3,"Pretty disappointed with this. Coating started peeling off, and on top of that smaller than the listing photos suggested.",2026-02-02,Yes,0.0
+R100479,Sports & Outdoors,Trail Running Shoes,H. Khan,5,"Honestly impressed — The kept water cold for over 24 hours, and grip is excellent even when sweaty.",2026-02-18,Yes,2.0
+R100768,Books,The Silent Orchard (Novel),H. Khan,5,"Really happy with this purchase. The print quality and binding are excellent, and couldn't put it down.",2025-10-12,Yes,0.0
+R100748,Books,The Startup Playbook,D'Souza,5,"Been using it for a few weeks now and The couldn't put it down, and couldn't put it down.",2026-06-07,Yes,5.0
+R100018,Beauty & Personal Care,Vitamin C Serum,A. Sharma,5,"Honestly impressed — The packaging is travel friendly, and absorbs quickly with no greasy residue.",2025-09-28,Yes,5.0
+R100694,Beauty & Personal Care,Hydrating Face Moisturizer,R. Gupta,3,"Decent for the price, though I've used better.",2025-12-06,No,6.0
+R100121,Books,Modern Python Cookbook,shopper_22,1,"Not what I expected at all. Ending felt rushed and unsatisfying, and on top of that pages started falling out after a week.",2026-05-05,Yes,0.0
+R100685,Sports & Outdoors,Trail Running Shoes,R. Gupta,5,"Been using it for a few weeks now and The perfect thickness for joint support, and perfect thickness for joint support.",2026-04-20,Yes,5.0
+R100274,Home & Kitchen,Non-Stick Cookware Set,shopper_22,1,"Regret buying this — Coating started peeling off, and on top of that smaller than the listing photos suggested.",2026-03-01,Yes,0.0
+R100433,Electronics,Portable SSD 1TB,A. Sharma,2,"Not what I expected at all. Charging case stopped working after a month, and on top of that charging case stopped working after a month.",2026-02-17,Yes,12.0
+R100816,Home & Kitchen,Non-Stick Cookware Set,K. Nair,2,"Wanted to like this but Coating started peeling off, and on top of that way too loud.",2026-01-02,Yes,8.0
+R100311,Electronics,Wireless Earbuds Pro,K. Nair,5,"Pleasantly surprised by this one. The sound quality is fantastic, and build quality feels premium.",2025-11-19,No,10.0
+R100689,Grocery,Cold Brew Coffee Concentrate,D'Souza,5,"Really happy with this purchase. The perfect portion size, and great texture, not overly sweet.",2026-05-02,Yes,2.0
+R100758,Books,Atomic Habits Workbook,P. Verma,2,"Not bad, not great — pretty middle of the road.",2026-04-21,Yes,5.0
+R100546,Electronics,Portable SSD 1TB,G. Joshi,5,"This exceeded my expectations. The setup took two minutes, and great value for the price.",2025-12-24,Yes,3.0
+R100181,Books,Modern Python Cookbook,review_guru,2,"Average product, met basic expectations but didn't wow me.",2026-03-26,Yes,0.0
+R100184,Electronics,Bluetooth Speaker Mini,O. Singh,1,"Wanted to like this but Software is buggy and laggy, and on top of that software is buggy and laggy.",2026-04-11,Yes,8.0
+R100406,Grocery,Extra Virgin Olive Oil 1L,T. Das,5,"Been using it for a few weeks now and The tastes fresh and authentic, and resealable packaging is handy.",2025-10-25,No,6.0
+R100606,Books,History of Ancient Trade,O. Singh,5,"Been using it for a few weeks now and The beautifully written and well paced, and explains complex ideas in a simple way.",2025-07-29,Yes,
+R100520,Electronics,4K Streaming Stick,J. Patel,4,"Been using it for a few weeks now and The sound quality is fantastic, and build quality feels premium.",2026-01-18,Yes,12.0
+R100380,Electronics,4K Streaming Stick,H. Khan,3,"Works fine so far, will update if anything changes.",2026-01-30,No,2.0
+R100410,Beauty & Personal Care,SPF 50 Sunscreen,P. Verma,3,"Not what I expected at all. Barely lasted three weeks, and on top of that caused irritation on sensitive skin.",2025-12-23,No,10.0
+R100634,Electronics,Noise Cancelling Headphones,review_guru,5,"Honestly impressed — The battery lasts all day, and build quality feels premium.",2026-03-27,Yes,14.0
+R100369,Sports & Outdoors,Camping Tent 4-Person,V. Rao,3,"Pretty disappointed with this. Zipper broke on the first trip, and on top of that material tore after light use.",2026-03-09,Yes,10.0
+R100780,Sports & Outdoors,Yoga Mat Extra Thick,V. Rao,3,"Pretty disappointed with this. Lid doesn't seal properly and it leaks, and on top of that material tore after light use.",2026-02-10,Yes,9.0
+R100756,Books,History of Ancient Trade,K. Nair,3,"Not bad, not great — pretty middle of the road.",2025-10-27,Yes,6.0
+R100684,Grocery,Protein Bars Variety Pack,L. Menon,1,"Wanted to like this but Arrived past the expiration date, and on top of that arrived past the expiration date.",2026-05-31,Yes,0.0
+R100078,Home & Kitchen,Ceramic Knife Set,M. Fernandes,3,"Average product, met basic expectations but didn't wow me.",2025-11-10,Yes,4.0
+R100573,Sports & Outdoors,Yoga Mat Extra Thick,T. Das,2,"Wanted to like this but Material tore after light use, and on top of that sizing runs way too small.",2025-07-14,Yes,1.0
+R100637,Electronics,4K Streaming Stick,L. Menon,2,"Wanted to like this but Battery drains way too fast, and on top of that connection keeps dropping.",2026-05-01,Yes,0.0
+R100607,Sports & Outdoors,Camping Tent 4-Person,C. Pillai,3,"Honestly impressed — The true to size and very comfortable, and grip is excellent even when sweaty.",2026-02-19,Yes,0.0
+R100722,Beauty & Personal Care,Vitamin C Serum,review_guru,5,"This exceeded my expectations. The packaging is travel friendly, and lasted longer than similar products I've tried.",2026-01-04,Yes,3.0
+R100860,Books,History of Ancient Trade,T. Das,5,"Honestly impressed — The recommended it to my whole book club, and couldn't put it down.",2026-02-11,Yes,5.0
+R100754,Beauty & Personal Care,Rechargeable Trimmer,B. Chatterjee,4,"Been using it for a few weeks now and The absorbs quickly with no greasy residue, and packaging is travel friendly.",2025-09-16,Yes,4.0
+R100839,Beauty & Personal Care,Hydrating Face Moisturizer,J. Patel,3,"Really happy with this purchase. The gentle even on sensitive skin, and absorbs quickly with no greasy residue.",2026-05-01,Yes,0.0
+R100416,Electronics,Noise Cancelling Headphones,B. Chatterjee,5,"This exceeded my expectations. The battery lasts all day, and syncs instantly with my phone.",2025-10-16,No,3.0
+R100673,Books,Atomic Habits Workbook,amazon_customer,3,"Two weeks in and Felt repetitive after the first few chapters, and on top of that pages started falling out after a week.",2026-05-23,Yes,3.0
+R100561,Grocery,Cold Brew Coffee Concentrate,S. Iyer,1,"Not what I expected at all. Arrived past the expiration date, and on top of that tastes artificial compared to the store version.",2026-04-11,Yes,5.0
+R100067,Home & Kitchen,Robot Vacuum X200,A. Sharma,1,"Two weeks in and Plastic parts feel flimsy, and on top of that leaked water from the base.",2026-02-21,Yes,1.0
+R100536,Sports & Outdoors,Yoga Mat Extra Thick,G. Joshi,5,"Honestly impressed — The kept water cold for over 24 hours, and easy to set up in under ten minutes.",2025-12-14,Yes,4.0
+R100077,Sports & Outdoors,Insulated Water Bottle,J. Patel,2,"Two weeks in and Lid doesn't seal properly and it leaks, and on top of that seams started fraying.",2026-03-20,Yes,11.0
+R100105,Grocery,Protein Bars Variety Pack,P. Verma,2,"Regret buying this — Jar was leaking inside the box, and on top of that much smaller portion than advertised.",2026-03-25,Yes,2.0
+R100835,Grocery,Organic Rolled Oats 2kg,H. Khan,3,"Decent for the price, though I've used better.",2025-12-23,Yes,4.0
+R100708,Electronics,Wireless Earbuds Pro,K. Nair,1,"Regret buying this — Charging case stopped working after a month, and on top of that charging case stopped working after a month.",2025-08-27,Yes,7.0
+R100638,Home & Kitchen,Memory Foam Pillow,O. Singh,1,"Pretty disappointed with this. Stopped heating after two weeks, and on top of that stopped heating after two weeks.",2025-12-05,Yes,0.0
+R100559,Sports & Outdoors,Trail Running Shoes,G. Joshi,4,"Been using it for a few weeks now and The true to size and very comfortable, and easy to set up in under ten minutes.",2026-05-17,Yes,0.0
+R100790,Home & Kitchen,Robot Vacuum X200,N. Reddy,5,"This exceeded my expectations. The quieter than I expected, and makes my kitchen routine so much faster.",2026-01-21,Yes,0.0
+R100868,Grocery,Cold Brew Coffee Concentrate,C. Pillai,3,"Not bad, not great — pretty middle of the road.",2026-04-24,Yes,2.0
+R100792,Grocery,Almond Butter Jar,G. Joshi,2,"Pretty disappointed with this. Packaging was crushed on arrival, and on top of that jar was leaking inside the box.",2026-05-27,Yes,0.0
+R100706,Home & Kitchen,Memory Foam Pillow,shopper_22,4,"Been using it for a few weeks now and The cooks food evenly every time, and so easy to clean.",2025-12-25,Yes,0.0
+R100490,Beauty & Personal Care,Rechargeable Trimmer,amazon_customer,5,"This exceeded my expectations. The worth every penny, and lasted longer than similar products I've tried.",2025-12-22,Yes,7.0
+R100525,Beauty & Personal Care,Electric Facial Cleanser,H. Khan,1,"Two weeks in and Pump dispenser stopped working, and on top of that pump dispenser stopped working.",2026-05-02,Yes,22.0
+R100767,Sports & Outdoors,Insulated Water Bottle,P. Verma,4,"Pleasantly surprised by this one. The kept water cold for over 24 hours, and perfect thickness for joint support.",2026-02-28,Yes,7.0
+R100605,Electronics,4K Streaming Stick,H. Khan,5,"Been using it for a few weeks now and The build quality feels premium, and great value for the price.",2026-03-22,Yes,0.0
+R100363,Home & Kitchen,Stainless Steel Air Fryer,N. Reddy,4,"Been using it for a few weeks now and The cooks food evenly every time, and quieter than I expected.",2026-01-20,Yes,14.0
+R100069,Sports & Outdoors,Camping Tent 4-Person,shopper_22,5,"Pleasantly surprised by this one. The perfect thickness for joint support, and held up great on rocky trails.",2026-02-10,Yes,8.0
+R100548,Books,The Startup Playbook,C. Pillai,3,"Average product, met basic expectations but didn't wow me.",2025-11-09,No,8.0
+R100160,Home & Kitchen,Memory Foam Pillow,L. Menon,5,"Honestly impressed — The makes my kitchen routine so much faster, and sturdy and well made.",2025-12-11,Yes,4.0
+R100011,Sports & Outdoors,Camping Tent 4-Person,A. Sharma,3,"Been using it for a few weeks now and The easy to set up in under ten minutes, and true to size and very comfortable.",2026-04-03,Yes,0.0
+R100144,Books,Mindful Mornings Journal,J. Patel,5,"Honestly impressed — The practical exercises actually helped, and practical exercises actually helped.",2026-02-11,Yes,0.0
+R100517,Home & Kitchen,Memory Foam Pillow,D'Souza,5,"Been using it for a few weeks now and The makes my kitchen routine so much faster, and so easy to clean.",2026-01-31,Yes,0.0
+R100427,Beauty & Personal Care,Rechargeable Trimmer,R. Gupta,5,"Pleasantly surprised by this one. The lasted longer than similar products I've tried, and packaging is travel friendly.",2025-11-15,No,
+R100639,Grocery,Protein Bars Variety Pack,C. Pillai,3,"Decent for the price, though I've used better.",2026-03-05,Yes,8.0
+R100176,Home & Kitchen,Stainless Steel Air Fryer,B. Chatterjee,1,"Wanted to like this but Stopped heating after two weeks, and on top of that smaller than the listing photos suggested.",2026-06-22,Yes,21.0
+R100440,Home & Kitchen,Stainless Steel Air Fryer,H. Khan,4,,2025-12-24,Yes,1.0
+R100521,Electronics,Bluetooth Speaker Mini,M. Fernandes,3,"Decent for the price, though I've used better.",2026-05-03,Yes,0.0
+R100793,Sports & Outdoors,Adjustable Dumbbell Set,K. Nair,3,"Been using it for a few weeks now and The grip is excellent even when sweaty, and perfect thickness for joint support.",2026-05-16,Yes,19.0
+R100872,Home & Kitchen,Non-Stick Cookware Set,C. Pillai,4,"Honestly impressed — The looks great on the counter, and makes my kitchen routine so much faster.",2026-05-09,No,5.0
+R100688,Beauty & Personal Care,Hydrating Face Moisturizer,V. Rao,5,"Really happy with this purchase. The lasted longer than similar products I've tried, and lasted longer than similar products I've tried.",2025-09-13,Yes,2.0
+R100231,Beauty & Personal Care,Rechargeable Trimmer,S. Iyer,1,"Not what I expected at all. Barely lasted three weeks, and on top of that smells too strong.",2026-04-18,Yes,0.0
+R100210,Electronics,Smartwatch Series 5,L. Menon,3,"Been using it for a few weeks now and The battery lasts all day, and great value for the price.",2026-05-11,Yes,1.0
+R100640,Electronics,Bluetooth Speaker Mini,K. Nair,5,"Pleasantly surprised by this one. The setup took two minutes, and sound quality is fantastic.",2026-04-19,Yes,1.0
+R100143,Books,The Silent Orchard (Novel),V. Rao,5,"This exceeded my expectations. The practical exercises actually helped, and practical exercises actually helped.",2026-05-03,Yes,0.0
+R100519,Grocery,Protein Bars Variety Pack,J. Patel,5,"Honestly impressed — The perfect portion size, and will definitely reorder.",2026-01-20,Yes,8.0
+R100017,Grocery,Almond Butter Jar,G. Joshi,5,"Been using it for a few weeks now and The will definitely reorder, and will definitely reorder.",2026-02-11,Yes,1.0
+R100298,Beauty & Personal Care,Rechargeable Trimmer,H. Khan,1,"Wanted to like this but Packaging arrived leaking, and on top of that packaging arrived leaking.",2026-03-21,Yes,6.0
+R100428,Books,The Silent Orchard (Novel),T. Das,2,"Pretty disappointed with this. Editing errors on almost every chapter, and on top of that ending felt rushed and unsatisfying.",2026-05-09,Yes,9.0
+R100612,Home & Kitchen,Memory Foam Pillow,O. Singh,2,"Pretty disappointed with this. Leaked water from the base, and on top of that way too loud.",2025-08-25,Yes,5.0
+R100843,Books,The Silent Orchard (Novel),O. Singh,2,"Not what I expected at all. Cover arrived bent and creased, and on top of that cover arrived bent and creased.",2026-03-22,Yes,10.0
+R100008,Sports & Outdoors,Insulated Water Bottle,D'Souza,4,"Really happy with this purchase. The kept water cold for over 24 hours, and easy to set up in under ten minutes.",2025-12-02,Yes,10.0
+R100156,Beauty & Personal Care,Vitamin C Serum,G. Joshi,3,"Been using it for a few weeks now and The lasted longer than similar products I've tried, and packaging is travel friendly.",2026-05-06,Yes,4.0
+R100539,Beauty & Personal Care,Hydrating Face Moisturizer,J. Patel,3,"It's okay, does what it says but nothing special.",2025-12-13,Yes,1.0
+R100506,Sports & Outdoors,Adjustable Dumbbell Set,B. Chatterjee,5,"Really happy with this purchase. The perfect thickness for joint support, and kept water cold for over 24 hours.",2025-12-14,No,7.0
+R100436,Beauty & Personal Care,Hydrating Face Moisturizer,G. Joshi,2,"Not bad, not great — pretty middle of the road.",2025-11-04,Yes,0.0
+R100266,Books,The Startup Playbook,V. Rao,2,"Pretty disappointed with this. Pages started falling out after a week, and on top of that editing errors on almost every chapter.",2025-11-14,Yes,0.0
+R100461,Electronics,Smartwatch Series 5,R. Gupta,1,"Wanted to like this but Customer support never responded, and on top of that arrived with a dead pixel.",2025-11-10,Yes,4.0
+R100576,Grocery,Almond Butter Jar,A. Sharma,5,"This exceeded my expectations. The arrived well before the best-by date, and will definitely reorder.",2026-05-03,Yes,10.0
+R100338,Grocery,Herbal Tea Sampler,S. Iyer,2,"Regret buying this — Jar was leaking inside the box, and on top of that texture was off, seemed stale.",2026-01-23,Yes,2.0
+R100255,Sports & Outdoors,Insulated Water Bottle,H. Khan,5,"This exceeded my expectations. The grip is excellent even when sweaty, and kept water cold for over 24 hours.",2026-02-10,Yes,4.0
+R100732,Grocery,Extra Virgin Olive Oil 1L,S. Iyer,5,"Pleasantly surprised by this one. The arrived well before the best-by date, and great texture, not overly sweet.",2025-12-03,Yes,0.0
+R100773,Books,Modern Python Cookbook,A. Sharma,1,"Not what I expected at all. Felt repetitive after the first few chapters, and on top of that pages started falling out after a week.",2025-11-24,Yes,0.0
+R100665,Books,Modern Python Cookbook,amazon_customer,1,"Pretty disappointed with this. Editing errors on almost every chapter, and on top of that cover arrived bent and creased.",2026-05-15,Yes,0.0
+R100560,Sports & Outdoors,Adjustable Dumbbell Set,review_guru,2,"Two weeks in and Zipper broke on the first trip, and on top of that sizing runs way too small.",2025-11-01,Yes,0.0
+R100208,Books,Atomic Habits Workbook,T. Das,5,"Been using it for a few weeks now and The recommended it to my whole book club, and practical exercises actually helped.",2026-04-18,Yes,3.0
+R100287,Home & Kitchen,Electric Kettle 1.7L,K. Nair,5,"This exceeded my expectations. The so easy to clean, and looks great on the counter.",2026-03-13,Yes,1.0
+R100001,Electronics,4K Streaming Stick,T. Das,5,"Pleasantly surprised by this one. The syncs instantly with my phone, and syncs instantly with my phone.",2026-04-10,Yes,7.0
+R100341,Grocery,Extra Virgin Olive Oil 1L,P. Verma,5,"This exceeded my expectations. The arrived well before the best-by date, and tastes fresh and authentic.",2026-04-06,Yes,14.0
+R100269,Sports & Outdoors,Adjustable Dumbbell Set,D'Souza,5,"Really happy with this purchase. The perfect thickness for joint support, and kept water cold for over 24 hours.",2026-02-12,Yes,3.0
+R100265,Books,History of Ancient Trade,J. Patel,1,"Two weeks in and Content is outdated for the price, and on top of that ending felt rushed and unsatisfying.",2026-04-25,Yes,12.0
+R100835,Grocery,Organic Rolled Oats 2kg,H. Khan,3,"Decent for the price, though I've used better.",2025-12-23,Yes,4.0
+R100747,Home & Kitchen,Robot Vacuum X200,P. Verma,3,"Pleasantly surprised by this one. The cooks food evenly every time, and quieter than I expected.",2026-03-21,No,12.0
+R100095,Home & Kitchen,Robot Vacuum X200,D'Souza,3,"Pretty disappointed with this. Coating started peeling off, and on top of that plastic parts feel flimsy.",2026-05-10,No,9.0
+R100880,Beauty & Personal Care,Rechargeable Trimmer,S. Iyer,2,"Regret buying this — Barely lasted three weeks, and on top of that caused irritation on sensitive skin.",2026-02-02,Yes,0.0
+R100042,Grocery,Extra Virgin Olive Oil 1L,M. Fernandes,3,"Average product, met basic expectations but didn't wow me.",2026-05-29,No,0.0
+R100731,Beauty & Personal Care,Hair Straightener Pro,D'Souza,1,"Pretty disappointed with this. Smells too strong, and on top of that caused irritation on sensitive skin.",2026-01-09,Yes,0.0
+R100651,Beauty & Personal Care,Electric Facial Cleanser,C. Pillai,1,"Wanted to like this but Pump dispenser stopped working, and on top of that smells too strong.",2025-09-20,Yes,11.0
+R100757,Grocery,Herbal Tea Sampler,C. Pillai,5,"This exceeded my expectations. The perfect portion size, and will definitely reorder.",2026-06-23,Yes,1.0
+R100628,Electronics,Bluetooth Speaker Mini,K. Nair,4,"This exceeded my expectations. The build quality feels premium, and sound quality is fantastic.",2026-03-29,Yes,9.0
+R100045,Sports & Outdoors,Camping Tent 4-Person,B. Chatterjee,5,"Honestly impressed — The perfect thickness for joint support, and true to size and very comfortable.",2026-04-02,Yes,0.0
+R100161,Sports & Outdoors,Adjustable Dumbbell Set,G. Joshi,1,"Pretty disappointed with this. Lid doesn't seal properly and it leaks, and on top of that material tore after light use.",2026-03-12,Yes,12.0
+R100727,Home & Kitchen,Non-Stick Cookware Set,H. Khan,3,"Been using it for a few weeks now and The sturdy and well made, and makes my kitchen routine so much faster.",2026-03-27,Yes,7.0
+R100629,Grocery,Almond Butter Jar,shopper_22,5,"Been using it for a few weeks now and The perfect portion size, and tastes fresh and authentic.",2026-02-18,Yes,5.0
+R100288,Sports & Outdoors,Yoga Mat Extra Thick,N. Reddy,5,"Really happy with this purchase. The perfect thickness for joint support, and grip is excellent even when sweaty.",2026-04-06,No,0.0
+R100589,Home & Kitchen,Ceramic Knife Set,B. Chatterjee,4,"Honestly impressed — The makes my kitchen routine so much faster, and looks great on the counter.",2026-03-21,Yes,5.0
+R100814,Home & Kitchen,Ceramic Knife Set,O. Singh,4,"Honestly impressed — The sturdy and well made, and cooks food evenly every time.",2026-01-06,Yes,0.0
+R100865,Beauty & Personal Care,Rechargeable Trimmer,K. Nair,5,"This exceeded my expectations. The absorbs quickly with no greasy residue, and worth every penny.",2026-06-24,Yes,11.0
+R100575,Beauty & Personal Care,Electric Facial Cleanser,G. Joshi,3,"It's okay, does what it says but nothing special.",2026-03-06,Yes,12.0
+R100315,Sports & Outdoors,Trail Running Shoes,H. Khan,1,"Two weeks in and Sizing runs way too small, and on top of that sizing runs way too small.",2025-08-21,Yes,0.0
+R100230,Books,Mindful Mornings Journal,shopper_22,5,,2025-09-11,Yes,0.0
+R100698,Home & Kitchen,Ceramic Knife Set,G. Joshi,5,"This exceeded my expectations. The makes my kitchen routine so much faster, and quieter than I expected.",2026-04-23,Yes,1.0
+R100751,Home & Kitchen,Memory Foam Pillow,G. Joshi,5,"Really happy with this purchase. The makes my kitchen routine so much faster, and so easy to clean.",2026-02-21,Yes,9.0
+R100711,Electronics,Smartwatch Series 5,amazon_customer,5,"Really happy with this purchase. The build quality feels premium, and build quality feels premium.",2026-02-09,Yes,0.0
+R100076,Books,Modern Python Cookbook,H. Khan,5,"Really happy with this purchase. The explains complex ideas in a simple way, and couldn't put it down.",2026-03-19,Yes,5.0
+R100633,Grocery,Extra Virgin Olive Oil 1L,B. Chatterjee,4,"This exceeded my expectations. The arrived well before the best-by date, and tastes fresh and authentic.",2026-04-14,Yes,9.0
+R100884,Electronics,Noise Cancelling Headphones,T. Das,4,"Been using it for a few weeks now and The build quality feels premium, and setup took two minutes.",2026-01-28,Yes,14.0
+R100247,Grocery,Almond Butter Jar,P. Verma,3,"Two weeks in and Arrived past the expiration date, and on top of that much smaller portion than advertised.",2025-12-02,No,1.0
+R100476,Beauty & Personal Care,Hydrating Face Moisturizer,P. Verma,1,"Wanted to like this but Barely lasted three weeks, and on top of that packaging arrived leaking.",2026-05-10,Yes,5.0
+R100670,Beauty & Personal Care,Hydrating Face Moisturizer,J. Patel,4,"Been using it for a few weeks now and The lasted longer than similar products I've tried, and lasted longer than similar products I've tried.",2025-11-07,Yes,12.0
+R100085,Sports & Outdoors,Insulated Water Bottle,S. Iyer,5,"Been using it for a few weeks now and The true to size and very comfortable, and true to size and very comfortable.",2026-01-09,Yes,0.0
+R100469,Electronics,Portable SSD 1TB,C. Pillai,5,"Been using it for a few weeks now and The setup took two minutes, and great value for the price.",2025-11-28,Yes,10.0
+R100225,Beauty & Personal Care,Hair Straightener Pro,P. Verma,5,"Honestly impressed — The gentle even on sensitive skin, and packaging is travel friendly.",2025-12-14,Yes,4.0
+R100331,Books,Modern Python Cookbook,P. Verma,1,"Two weeks in and Editing errors on almost every chapter, and on top of that editing errors on almost every chapter.",2025-12-21,Yes,0.0
+R100233,Electronics,Smartwatch Series 5,T. Das,2,"Regret buying this — Battery drains way too fast, and on top of that software is buggy and laggy.",2025-09-15,Yes,8.0
+R100588,Books,Modern Python Cookbook,shopper_22,5,"Honestly impressed — The practical exercises actually helped, and couldn't put it down.",2026-05-17,Yes,2.0
+R100475,Grocery,Extra Virgin Olive Oil 1L,shopper_22,3,"This exceeded my expectations. The tastes fresh and authentic, and perfect portion size.",2026-01-05,Yes,8.0
+R100813,Books,Atomic Habits Workbook,review_guru,1,"Not what I expected at all. Content is outdated for the price, and on top of that pages started falling out after a week.",2025-11-20,Yes,1.0
+R100794,Grocery,Extra Virgin Olive Oil 1L,review_guru,1,"Two weeks in and Tastes artificial compared to the store version, and on top of that packaging was crushed on arrival.",2026-05-10,Yes,1.0
+R100599,Sports & Outdoors,Camping Tent 4-Person,T. Das,5,"This exceeded my expectations. The held up great on rocky trails, and easy to set up in under ten minutes.",2025-11-30,No,4.0
+R100421,Beauty & Personal Care,Vitamin C Serum,J. Patel,3,"Regret buying this — Barely lasted three weeks, and on top of that packaging arrived leaking.",2025-11-09,Yes,2.0
+R100687,Grocery,Herbal Tea Sampler,K. Nair,2,"Pretty disappointed with this. Tastes artificial compared to the store version, and on top of that jar was leaking inside the box.",2026-01-06,No,1.0
+R100182,Sports & Outdoors,Camping Tent 4-Person,S. Iyer,5,"Really happy with this purchase. The grip is excellent even when sweaty, and easy to set up in under ten minutes.",2025-11-13,No,6.0
+R100617,Books,Atomic Habits Workbook,amazon_customer,4,"Not bad, not great — pretty middle of the road.",2026-02-17,Yes,5.0
+R100332,Electronics,4K Streaming Stick,amazon_customer,2,"Works fine so far, will update if anything changes.",2026-01-16,Yes,6.0
+R100438,Electronics,4K Streaming Stick,P. Verma,5,"Honestly impressed — The build quality feels premium, and setup took two minutes.",2025-10-15,Yes,8.0
+R100049,Electronics,Smartwatch Series 5,G. Joshi,3,"Average product, met basic expectations but didn't wow me.",2026-02-14,Yes,4.0
+R100005,Home & Kitchen,Non-Stick Cookware Set,B. Chatterjee,1,"Pretty disappointed with this. Coating started peeling off, and on top of that stopped heating after two weeks.",2026-03-25,Yes,6.0
+R100529,Books,Atomic Habits Workbook,amazon_customer,5,"Pleasantly surprised by this one. The beautifully written and well paced, and beautifully written and well paced.",2026-03-11,Yes,6.0
+R100234,Books,The Silent Orchard (Novel),review_guru,2,"Pretty disappointed with this. Editing errors on almost every chapter, and on top of that content is outdated for the price.",2025-12-04,Yes,8.0
+R100486,Grocery,Organic Rolled Oats 2kg,V. Rao,1,"Not what I expected at all. Texture was off, seemed stale, and on top of that tastes artificial compared to the store version.",2026-03-09,No,3.0
+R100894,Electronics,Noise Cancelling Headphones,R. Gupta,1,"Two weeks in and Software is buggy and laggy, and on top of that connection keeps dropping.",2026-03-17,No,1.0
+R100497,Beauty & Personal Care,Electric Facial Cleanser,A. Sharma,1,"Not what I expected at all. Pump dispenser stopped working, and on top of that smells too strong.",2026-02-28,Yes,1.0
+R100819,Sports & Outdoors,Camping Tent 4-Person,P. Verma,5,"Been using it for a few weeks now and The grip is excellent even when sweaty, and held up great on rocky trails.",2026-05-19,Yes,2.0
+R100106,Grocery,Extra Virgin Olive Oil 1L,J. Patel,4,"Average product, met basic expectations but didn't wow me.",2026-01-03,Yes,0.0
+R100443,Books,History of Ancient Trade,review_guru,2,"Two weeks in and Editing errors on almost every chapter, and on top of that pages started falling out after a week.",2026-05-15,Yes,0.0
+R100488,Beauty & Personal Care,Rechargeable Trimmer,M. Fernandes,5,"Honestly impressed — The gentle even on sensitive skin, and worth every penny.",2026-01-24,Yes,1.0
+R100646,Grocery,Protein Bars Variety Pack,J. Patel,5,"Been using it for a few weeks now and The great texture, not overly sweet, and great texture, not overly sweet.",2025-09-17,Yes,5.0
+R100012,Beauty & Personal Care,Rechargeable Trimmer,B. Chatterjee,1,"Regret buying this — Broke me out within days, and on top of that pump dispenser stopped working.",2025-07-20,Yes,0.0
+R100738,Sports & Outdoors,Resistance Bands Set,R. Gupta,1,"Not what I expected at all. Seams started fraying, and on top of that poles bent in normal wind.",2026-05-01,Yes,0.0
+R100726,Grocery,Cold Brew Coffee Concentrate,N. Reddy,5,"Been using it for a few weeks now and The resealable packaging is handy, and resealable packaging is handy.",2026-04-05,Yes,4.0
+R100190,Sports & Outdoors,Yoga Mat Extra Thick,amazon_customer,1,"Regret buying this — Lid doesn't seal properly and it leaks, and on top of that zipper broke on the first trip.",2026-02-24,No,5.0
+R100861,Books,Atomic Habits Workbook,M. Fernandes,5,"This exceeded my expectations. The beautifully written and well paced, and print quality and binding are excellent.",2025-12-30,Yes,10.0
+R100282,Electronics,Noise Cancelling Headphones,H. Khan,3,"Not bad, not great — pretty middle of the road.",2025-10-16,Yes,4.0
+R100029,Books,The Silent Orchard (Novel),K. Nair,1,"Pretty disappointed with this. Content is outdated for the price, and on top of that editing errors on almost every chapter.",2026-05-24,No,3.0
+R100169,Beauty & Personal Care,Vitamin C Serum,S. Iyer,2,"Not what I expected at all. Broke me out within days, and on top of that barely lasted three weeks.",2026-03-05,Yes,0.0
+R100180,Beauty & Personal Care,Hair Straightener Pro,C. Pillai,4,"Been using it for a few weeks now and The packaging is travel friendly, and gentle even on sensitive skin.",2025-09-30,No,0.0
+R100100,Beauty & Personal Care,Electric Facial Cleanser,C. Pillai,5,"Been using it for a few weeks now and The absorbs quickly with no greasy residue, and absorbs quickly with no greasy residue.",2026-04-04,Yes,7.0
+R100197,Grocery,Organic Rolled Oats 2kg,A. Sharma,4,"Been using it for a few weeks now and The perfect portion size, and resealable packaging is handy.",2026-03-17,Yes,4.0
+R100495,Sports & Outdoors,Yoga Mat Extra Thick,review_guru,5,"Honestly impressed — The true to size and very comfortable, and easy to set up in under ten minutes.",2025-11-19,Yes,0.0
+R100721,Grocery,Herbal Tea Sampler,C. Pillai,5,"Really happy with this purchase. The perfect portion size, and resealable packaging is handy.",2026-04-27,Yes,0.0
+R100647,Sports & Outdoors,Adjustable Dumbbell Set,S. Iyer,3,"Pretty disappointed with this. Poles bent in normal wind, and on top of that zipper broke on the first trip.",2025-11-11,Yes,8.0
+R100889,Sports & Outdoors,Trail Running Shoes,P. Verma,3,"Average product, met basic expectations but didn't wow me.",2025-11-28,Yes,4.0
+R100848,Electronics,Smartwatch Series 5,T. Das,2,"Regret buying this — Connection keeps dropping, and on top of that connection keeps dropping.",2026-04-24,Yes,0.0
+R100710,Books,History of Ancient Trade,shopper_22,2,"Not what I expected at all. Editing errors on almost every chapter, and on top of that felt repetitive after the first few chapters.",2026-02-24,Yes,
+R100373,Beauty & Personal Care,Rechargeable Trimmer,shopper_22,5,"Pleasantly surprised by this one. The worth every penny, and packaging is travel friendly.",2026-05-17,Yes,0.0
+R100678,Electronics,Bluetooth Speaker Mini,D'Souza,3,"Not bad, not great — pretty middle of the road.",2026-03-18,Yes,12.0
+R100808,Beauty & Personal Care,Electric Facial Cleanser,R. Gupta,5,"Pleasantly surprised by this one. The absorbs quickly with no greasy residue, and worth every penny.",2026-03-06,Yes,10.0
+R100648,Electronics,Wireless Earbuds Pro,D'Souza,2,"Wanted to like this but Customer support never responded, and on top of that charging case stopped working after a month.",2026-02-03,Yes,7.0
+R100797,Books,Mindful Mornings Journal,L. Menon,5,"This exceeded my expectations. The explains complex ideas in a simple way, and couldn't put it down.",2026-02-28,Yes,10.0
+R100460,Home & Kitchen,Stainless Steel Air Fryer,T. Das,1,"Regret buying this — Plastic parts feel flimsy, and on top of that plastic parts feel flimsy.",2025-07-25,Yes,11.0
+R100413,Books,Mindful Mornings Journal,review_guru,4,"This exceeded my expectations. The recommended it to my whole book club, and couldn't put it down.",2026-02-18,Yes,0.0
+R100131,Electronics,Noise Cancelling Headphones,D'Souza,5,"Honestly impressed — The battery lasts all day, and build quality feels premium.",2025-11-11,Yes,10.0
+R100039,Beauty & Personal Care,Electric Facial Cleanser,review_guru,3,"Honestly impressed — The gentle even on sensitive skin, and worth every penny.",2026-01-10,Yes,6.0
+R100434,Grocery,Protein Bars Variety Pack,V. Rao,5,"Honestly impressed — The resealable packaging is handy, and will definitely reorder.",2026-05-31,Yes,6.0
+R100215,Beauty & Personal Care,Rechargeable Trimmer,R. Gupta,5,"This exceeded my expectations. The worth every penny, and absorbs quickly with no greasy residue.",2026-02-14,Yes,13.0
+R100555,Sports & Outdoors,Trail Running Shoes,B. Chatterjee,5,"Pleasantly surprised by this one. The kept water cold for over 24 hours, and grip is excellent even when sweaty.",2026-05-09,Yes,12.0
+R100566,Electronics,Bluetooth Speaker Mini,N. Reddy,3,"Two weeks in and Battery drains way too fast, and on top of that connection keeps dropping.",2026-03-22,Yes,4.0
+R100762,Books,Mindful Mornings Journal,P. Verma,5,"Been using it for a few weeks now and The couldn't put it down, and practical exercises actually helped.",2026-06-03,No,13.0
+R100474,Grocery,Extra Virgin Olive Oil 1L,G. Joshi,3,"Pleasantly surprised by this one. The resealable packaging is handy, and arrived well before the best-by date.",2026-03-03,Yes,3.0
+R100456,Home & Kitchen,Robot Vacuum X200,G. Joshi,5,"Been using it for a few weeks now and The so easy to clean, and cooks food evenly every time.",2026-05-08,Yes,1.0
+R100811,Electronics,Noise Cancelling Headphones,S. Iyer,2,"Not what I expected at all. Customer support never responded, and on top of that arrived with a dead pixel.",2026-04-09,Yes,9.0
+R100260,Beauty & Personal Care,SPF 50 Sunscreen,O. Singh,5,"Been using it for a few weeks now and The lasted longer than similar products I've tried, and gentle even on sensitive skin.",2025-11-01,Yes,7.0
+R100035,Electronics,Portable SSD 1TB,P. Verma,5,"This exceeded my expectations. The sound quality is fantastic, and setup took two minutes.",2026-04-01,Yes,2.0
+R100309,Beauty & Personal Care,SPF 50 Sunscreen,M. Fernandes,3,"Really happy with this purchase. The lasted longer than similar products I've tried, and worth every penny.",2026-02-22,Yes,0.0
+R100276,Home & Kitchen,Non-Stick Cookware Set,R. Gupta,3,"It's okay, does what it says but nothing special.",2025-11-21,Yes,0.0
+R100636,Sports & Outdoors,Resistance Bands Set,M. Fernandes,2,"Two weeks in and Sizing runs way too small, and on top of that poles bent in normal wind.",2025-09-03,Yes,0.0
+R100654,Electronics,Noise Cancelling Headphones,H. Khan,5,"Been using it for a few weeks now and The great value for the price, and battery lasts all day.",2026-03-13,No,1.0
+R100622,Beauty & Personal Care,Electric Facial Cleanser,O. Singh,3,"Average product, met basic expectations but didn't wow me.",2025-10-10,No,0.0
+R100393,Grocery,Cold Brew Coffee Concentrate,N. Reddy,3,"Regret buying this — Tastes artificial compared to the store version, and on top of that packaging was crushed on arrival.",2026-05-11,Yes,7.0
+R100857,Home & Kitchen,Memory Foam Pillow,N. Reddy,1,"Regret buying this — Coating started peeling off, and on top of that way too loud.",2026-05-10,No,0.0
+R100107,Beauty & Personal Care,Electric Facial Cleanser,review_guru,5,"Been using it for a few weeks now and The absorbs quickly with no greasy residue, and absorbs quickly with no greasy residue.",2026-05-11,Yes,0.0
+R100863,Electronics,4K Streaming Stick,V. Rao,5,"Been using it for a few weeks now and The battery lasts all day, and setup took two minutes.",2026-05-16,Yes,0.0
+R100524,Sports & Outdoors,Adjustable Dumbbell Set,review_guru,4,"Average product, met basic expectations but didn't wow me.",2026-01-29,Yes,15.0
+R100784,Sports & Outdoors,Adjustable Dumbbell Set,review_guru,1,"Not what I expected at all. Lid doesn't seal properly and it leaks, and on top of that seams started fraying.",2025-09-11,Yes,8.0
+R100047,Home & Kitchen,Electric Kettle 1.7L,O. Singh,3,"Really happy with this purchase. The cooks food evenly every time, and so easy to clean.",2026-05-06,Yes,0.0
+R100203,Beauty & Personal Care,Rechargeable Trimmer,shopper_22,4,"Average product, met basic expectations but didn't wow me.",2026-01-05,Yes,0.0
+R100845,Books,Atomic Habits Workbook,O. Singh,5,"Honestly impressed — The beautifully written and well paced, and beautifully written and well paced.",2026-02-09,Yes,0.0
+R100631,Sports & Outdoors,Adjustable Dumbbell Set,D'Souza,4,"Really happy with this purchase. The true to size and very comfortable, and easy to set up in under ten minutes.",2025-10-04,Yes,3.0
+R100021,Grocery,Extra Virgin Olive Oil 1L,R. Gupta,4,"Really happy with this purchase. The tastes fresh and authentic, and arrived well before the best-by date.",2025-12-15,Yes,10.0
+R100402,Sports & Outdoors,Insulated Water Bottle,R. Gupta,2,"Pretty disappointed with this. Lid doesn't seal properly and it leaks, and on top of that poles bent in normal wind.",2026-01-30,Yes,0.0
+R100083,Electronics,Wireless Earbuds Pro,A. Sharma,5,"Pleasantly surprised by this one. The great value for the price, and syncs instantly with my phone.",2026-06-27,Yes,
+R100130,Beauty & Personal Care,Electric Facial Cleanser,K. Nair,3,"Decent for the price, though I've used better.",2026-03-10,Yes,9.0
+R100415,Electronics,4K Streaming Stick,S. Iyer,4,"Decent for the price, though I've used better.",2026-06-11,Yes,4.0
+R100741,Grocery,Cold Brew Coffee Concentrate,D'Souza,4,"Works fine so far, will update if anything changes.",2026-02-11,No,13.0
+R100697,Grocery,Organic Rolled Oats 2kg,T. Das,5,"Really happy with this purchase. The tastes fresh and authentic, and perfect portion size.",2025-11-22,Yes,3.0
+R100286,Books,Modern Python Cookbook,H. Khan,5,"Honestly impressed — The recommended it to my whole book club, and couldn't put it down.",2026-05-20,No,6.0
+R100123,Sports & Outdoors,Camping Tent 4-Person,H. Khan,5,"Honestly impressed — The true to size and very comfortable, and held up great on rocky trails.",2025-10-14,Yes,0.0
+R100033,Sports & Outdoors,Insulated Water Bottle,N. Reddy,2,"Pretty disappointed with this. Zipper broke on the first trip, and on top of that seams started fraying.",2025-11-12,Yes,2.0
+R100891,Books,The Silent Orchard (Novel),O. Singh,5,"This exceeded my expectations. The beautifully written and well paced, and print quality and binding are excellent.",2025-11-30,Yes,7.0
+R100516,Home & Kitchen,Stainless Steel Air Fryer,O. Singh,2,"Works fine so far, will update if anything changes.",2025-12-11,Yes,0.0
+R100019,Electronics,Bluetooth Speaker Mini,review_guru,5,"Pleasantly surprised by this one. The setup took two minutes, and great value for the price.",2025-10-31,No,16.0
+R100846,Electronics,4K Streaming Stick,V. Rao,5,"This exceeded my expectations. The syncs instantly with my phone, and build quality feels premium.",2026-01-04,No,4.0
+R100219,Home & Kitchen,Memory Foam Pillow,G. Joshi,1,"Two weeks in and Coating started peeling off, and on top of that coating started peeling off.",2026-02-09,Yes,6.0
+R100748,Books,The Startup Playbook,D'Souza,5,"Been using it for a few weeks now and The couldn't put it down, and couldn't put it down.",2026-06-07,Yes,5.0
+R100481,Beauty & Personal Care,Electric Facial Cleanser,P. Verma,5,"Honestly impressed — The lasted longer than similar products I've tried, and absorbs quickly with no greasy residue.",2025-12-22,No,0.0
+R100356,Sports & Outdoors,Adjustable Dumbbell Set,C. Pillai,2,"Not what I expected at all. Sizing runs way too small, and on top of that sizing runs way too small.",2026-04-19,No,10.0
+R100661,Beauty & Personal Care,Hair Straightener Pro,review_guru,5,"Honestly impressed — The skin feels noticeably smoother, and lasted longer than similar products I've tried.",2026-04-08,Yes,5.0
+R100224,Books,Atomic Habits Workbook,amazon_customer,3,"Regret buying this — Pages started falling out after a week, and on top of that editing errors on almost every chapter.",2026-03-02,Yes,4.0
+R100759,Grocery,Organic Rolled Oats 2kg,R. Gupta,3,"Not bad, not great — pretty middle of the road.",2026-05-04,Yes,3.0
+R100092,Beauty & Personal Care,SPF 50 Sunscreen,C. Pillai,4,"This exceeded my expectations. The skin feels noticeably smoother, and lasted longer than similar products I've tried.",2026-03-13,Yes,8.0
+R100151,Sports & Outdoors,Trail Running Shoes,R. Gupta,5,"Pleasantly surprised by this one. The kept water cold for over 24 hours, and kept water cold for over 24 hours.",2026-02-25,Yes,17.0
+R100897,Electronics,Portable SSD 1TB,P. Verma,4,"Average product, met basic expectations but didn't wow me.",2026-03-22,Yes,4.0
+R100317,Home & Kitchen,Ceramic Knife Set,G. Joshi,3,"This exceeded my expectations. The cooks food evenly every time, and cooks food evenly every time.",2026-02-01,No,10.0
+R100448,Beauty & Personal Care,Rechargeable Trimmer,amazon_customer,2,"Regret buying this — Caused irritation on sensitive skin, and on top of that caused irritation on sensitive skin.",2026-03-29,Yes,0.0
+R100803,Home & Kitchen,Robot Vacuum X200,C. Pillai,1,"Pretty disappointed with this. Way too loud, and on top of that leaked water from the base.",2026-03-08,Yes,8.0
+R100745,Electronics,Noise Cancelling Headphones,shopper_22,4,"Honestly impressed — The build quality feels premium, and build quality feels premium.",2025-10-24,Yes,14.0
+R100522,Books,The Silent Orchard (Novel),T. Das,5,"Really happy with this purchase. The recommended it to my whole book club, and explains complex ideas in a simple way.",2025-11-25,Yes,0.0
+R100279,Sports & Outdoors,Yoga Mat Extra Thick,shopper_22,2,"Not what I expected at all. Lid doesn't seal properly and it leaks, and on top of that poles bent in normal wind.",2025-11-15,Yes,9.0
+R100583,Books,The Startup Playbook,amazon_customer,5,"Pleasantly surprised by this one. The explains complex ideas in a simple way, and recommended it to my whole book club.",2026-04-10,Yes,0.0
+R100764,Grocery,Herbal Tea Sampler,V. Rao,5,"Pleasantly surprised by this one. The resealable packaging is handy, and will definitely reorder.",2026-02-26,Yes,9.0
+R100604,Home & Kitchen,Electric Kettle 1.7L,A. Sharma,3,"It's okay, does what it says but nothing special.",2025-11-05,No,0.0
+R100349,Books,History of Ancient Trade,B. Chatterjee,1,"Wanted to like this but Felt repetitive after the first few chapters, and on top of that cover arrived bent and creased.",2025-09-09,Yes,1.0
+R100374,Beauty & Personal Care,Hydrating Face Moisturizer,K. Nair,1,"Two weeks in and Smells too strong, and on top of that pump dispenser stopped working.",2026-04-15,Yes,0.0
+R100400,Grocery,Cold Brew Coffee Concentrate,M. Fernandes,4,"Honestly impressed — The arrived well before the best-by date, and arrived well before the best-by date.",2026-04-17,Yes,1.0
+R100704,Electronics,Smartwatch Series 5,shopper_22,3,"This exceeded my expectations. The battery lasts all day, and sound quality is fantastic.",2026-04-02,Yes,0.0
+R100257,Electronics,Noise Cancelling Headphones,P. Verma,2,"Works fine so far, will update if anything changes.",2026-03-11,Yes,4.0
+R100851,Grocery,Protein Bars Variety Pack,A. Sharma,4,"Pleasantly surprised by this one. The arrived well before the best-by date, and great texture, not overly sweet.",2026-01-19,Yes,5.0
+R100072,Grocery,Cold Brew Coffee Concentrate,shopper_22,3,"Average product, met basic expectations but didn't wow me.",2025-12-24,Yes,4.0
+R100195,Sports & Outdoors,Trail Running Shoes,O. Singh,1,"Two weeks in and Material tore after light use, and on top of that sizing runs way too small.",2026-01-06,Yes,0.0
+R100483,Grocery,Cold Brew Coffee Concentrate,review_guru,2,"Pretty disappointed with this. Texture was off, seemed stale, and on top of that tastes artificial compared to the store version.",2026-02-06,Yes,6.0
+R100855,Grocery,Cold Brew Coffee Concentrate,M. Fernandes,4,"Honestly impressed — The perfect portion size, and arrived well before the best-by date.",2025-10-24,No,5.0
+R100137,Beauty & Personal Care,SPF 50 Sunscreen,H. Khan,4,"Been using it for a few weeks now and The packaging is travel friendly, and gentle even on sensitive skin.",2025-12-28,Yes,4.0
+R100494,Home & Kitchen,Electric Kettle 1.7L,G. Joshi,5,"This exceeded my expectations. The sturdy and well made, and looks great on the counter.",2026-05-04,Yes,0.0
+R100772,Electronics,Wireless Earbuds Pro,amazon_customer,5,"Pleasantly surprised by this one. The great value for the price, and build quality feels premium.",2026-05-09,No,0.0
+R100550,Books,Atomic Habits Workbook,K. Nair,2,"Not bad, not great — pretty middle of the road.",2026-03-29,Yes,5.0
+R100462,Beauty & Personal Care,SPF 50 Sunscreen,amazon_customer,5,"Been using it for a few weeks now and The packaging is travel friendly, and lasted longer than similar products I've tried.",2026-04-18,Yes,5.0
+R100201,Books,Modern Python Cookbook,S. Iyer,5,"Been using it for a few weeks now and The print quality and binding are excellent, and practical exercises actually helped.",2026-02-13,Yes,5.0
+R100312,Books,The Startup Playbook,D'Souza,5,"Been using it for a few weeks now and The explains complex ideas in a simple way, and beautifully written and well paced.",2025-12-22,Yes,0.0
+R100290,Home & Kitchen,Robot Vacuum X200,L. Menon,5,"Pleasantly surprised by this one. The sturdy and well made, and quieter than I expected.",2026-01-12,Yes,0.0
+R100189,Books,History of Ancient Trade,D'Souza,3,"Pleasantly surprised by this one. The explains complex ideas in a simple way, and beautifully written and well paced.",2025-11-24,Yes,5.0
+R100763,Sports & Outdoors,Yoga Mat Extra Thick,L. Menon,5,"This exceeded my expectations. The perfect thickness for joint support, and perfect thickness for joint support.",2026-02-21,Yes,10.0
+R100112,Electronics,4K Streaming Stick,R. Gupta,3,"Really happy with this purchase. The sound quality is fantastic, and setup took two minutes.",2025-10-13,No,8.0
+R100183,Beauty & Personal Care,Vitamin C Serum,N. Reddy,3,"Regret buying this — Smells too strong, and on top of that packaging arrived leaking.",2025-10-27,Yes,18.0
+R100152,Books,The Silent Orchard (Novel),O. Singh,2,"Decent for the price, though I've used better.",2025-10-30,Yes,9.0
+R100824,Books,The Silent Orchard (Novel),K. Nair,2,"Regret buying this — Pages started falling out after a week, and on top of that cover arrived bent and creased.",2026-04-12,No,6.0
+R100325,Electronics,Wireless Earbuds Pro,K. Nair,5,"Really happy with this purchase. The battery lasts all day, and great value for the price.",2025-10-10,Yes,0.0
+R100703,Books,The Startup Playbook,H. Khan,1,"Regret buying this — Ending felt rushed and unsatisfying, and on top of that cover arrived bent and creased.",2025-12-28,No,4.0
+R100044,Sports & Outdoors,Resistance Bands Set,O. Singh,4,"Been using it for a few weeks now and The perfect thickness for joint support, and perfect thickness for joint support.",2026-03-11,Yes,6.0
+R100444,Home & Kitchen,Non-Stick Cookware Set,L. Menon,2,"Not what I expected at all. Coating started peeling off, and on top of that plastic parts feel flimsy.",2025-10-31,Yes,8.0
+R100787,Sports & Outdoors,Yoga Mat Extra Thick,R. Gupta,5,"Really happy with this purchase. The grip is excellent even when sweaty, and easy to set up in under ten minutes.",2026-05-01,Yes,2.0
+R100006,Beauty & Personal Care,Hydrating Face Moisturizer,O. Singh,5,"This exceeded my expectations. The worth every penny, and worth every penny.",2026-03-25,Yes,4.0
+R100250,Books,Modern Python Cookbook,K. Nair,4,,2026-04-25,Yes,12.0
+R100823,Sports & Outdoors,Insulated Water Bottle,G. Joshi,4,"Average product, met basic expectations but didn't wow me.",2025-12-25,Yes,
+R100075,Beauty & Personal Care,Hair Straightener Pro,C. Pillai,5,"Really happy with this purchase. The skin feels noticeably smoother, and gentle even on sensitive skin.",2026-03-24,Yes,5.0
+R100512,Home & Kitchen,Robot Vacuum X200,V. Rao,4,"Pleasantly surprised by this one. The quieter than I expected, and makes my kitchen routine so much faster.",2026-04-28,Yes,7.0
+R100391,Electronics,Noise Cancelling Headphones,L. Menon,1,"Pretty disappointed with this. Arrived with a dead pixel, and on top of that customer support never responded.",2025-12-20,Yes,6.0
+R100895,Grocery,Cold Brew Coffee Concentrate,D'Souza,3,"Decent for the price, though I've used better.",2026-06-09,Yes,0.0
+R100432,Grocery,Herbal Tea Sampler,M. Fernandes,4,"It's okay, does what it says but nothing special.",2026-01-17,Yes,1.0
+R100068,Home & Kitchen,Non-Stick Cookware Set,N. Reddy,3,,2026-03-08,Yes,5.0
+R100167,Sports & Outdoors,Insulated Water Bottle,J. Patel,1,"Pretty disappointed with this. Poles bent in normal wind, and on top of that sizing runs way too small.",2026-05-09,Yes,9.0
+R100730,Sports & Outdoors,Resistance Bands Set,G. Joshi,5,"Pleasantly surprised by this one. The kept water cold for over 24 hours, and grip is excellent even when sweaty.",2026-05-24,Yes,10.0
+R100554,Books,History of Ancient Trade,K. Nair,1,"Regret buying this — Editing errors on almost every chapter, and on top of that cover arrived bent and creased.",2025-11-13,Yes,0.0
+R100366,Home & Kitchen,Ceramic Knife Set,H. Khan,5,"Pleasantly surprised by this one. The looks great on the counter, and so easy to clean.",2026-02-26,No,12.0
+R100345,Grocery,Organic Rolled Oats 2kg,H. Khan,2,"Not what I expected at all. Texture was off, seemed stale, and on top of that jar was leaking inside the box.",2025-11-11,Yes,18.0
+R100584,Beauty & Personal Care,Vitamin C Serum,J. Patel,5,"Honestly impressed — The skin feels noticeably smoother, and lasted longer than similar products I've tried.",2025-10-16,Yes,3.0
+R100535,Beauty & Personal Care,Vitamin C Serum,K. Nair,4,"Been using it for a few weeks now and The packaging is travel friendly, and gentle even on sensitive skin.",2026-04-19,Yes,3.0
+R100398,Home & Kitchen,Ceramic Knife Set,O. Singh,2,"Regret buying this — Plastic parts feel flimsy, and on top of that plastic parts feel flimsy.",2025-10-12,Yes,4.0
+R100185,Electronics,Wireless Earbuds Pro,C. Pillai,5,"Honestly impressed — The setup took two minutes, and great value for the price.",2026-02-02,Yes,0.0
+R100348,Home & Kitchen,Ceramic Knife Set,L. Menon,4,"This exceeded my expectations. The cooks food evenly every time, and sturdy and well made.",2026-04-24,Yes,7.0
+R100615,Home & Kitchen,Memory Foam Pillow,P. Verma,4,"Pleasantly surprised by this one. The sturdy and well made, and sturdy and well made.",2026-03-30,Yes,0.0
+R100211,Beauty & Personal Care,Hair Straightener Pro,K. Nair,4,"Honestly impressed — The packaging is travel friendly, and gentle even on sensitive skin.",2026-05-06,Yes,2.0
+R100579,Electronics,4K Streaming Stick,review_guru,3,"This exceeded my expectations. The sound quality is fantastic, and setup took two minutes.",2026-05-05,Yes,1.0
+R100502,Home & Kitchen,Non-Stick Cookware Set,N. Reddy,5,"Really happy with this purchase. The looks great on the counter, and sturdy and well made.",2026-04-07,Yes,2.0
+R100537,Electronics,Wireless Earbuds Pro,D'Souza,1,"Not what I expected at all. Charging case stopped working after a month, and on top of that arrived with a dead pixel.",2026-01-13,Yes,0.0
+R100196,Grocery,Almond Butter Jar,review_guru,2,"Two weeks in and Tastes artificial compared to the store version, and on top of that much smaller portion than advertised.",2026-02-20,Yes,2.0
+R100175,Electronics,Portable SSD 1TB,O. Singh,1,"Regret buying this — Customer support never responded, and on top of that charging case stopped working after a month.",2025-12-27,No,10.0
